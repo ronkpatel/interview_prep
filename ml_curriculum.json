@@ -1,0 +1,4936 @@
+{
+  "_id": "ml",
+  "domain": "ml",
+  "title": "Machine Learning",
+  "order": 1,
+  "chapters": [
+    {
+      "chapter_id": "ml-fundamentals",
+      "title": "ML FUNDAMENTALS",
+      "order": 1,
+      "topics": [
+        {
+          "topic_id": "ml-fundamentals-supervised-learning",
+          "title": "supervised learning",
+          "order": 1
+        },
+        {
+          "topic_id": "ml-fundamentals-unsupervised-learning",
+          "title": "unsupervised learning",
+          "order": 2
+        },
+        {
+          "topic_id": "ml-fundamentals-semi-supervised-learning",
+          "title": "semi-supervised learning",
+          "order": 3
+        },
+        {
+          "topic_id": "ml-fundamentals-self-supervised-learning",
+          "title": "self-supervised learning",
+          "order": 4
+        },
+        {
+          "topic_id": "ml-fundamentals-reinforcement-learning-fundamentals",
+          "title": "reinforcement learning fundamentals",
+          "order": 5
+        },
+        {
+          "topic_id": "ml-fundamentals-transfer-learning",
+          "title": "transfer learning",
+          "order": 6
+        },
+        {
+          "topic_id": "ml-fundamentals-multitask-learning",
+          "title": "multitask learning",
+          "order": 7
+        },
+        {
+          "topic_id": "ml-fundamentals-online-learning",
+          "title": "online learning",
+          "order": 8
+        },
+        {
+          "topic_id": "ml-fundamentals-active-learning",
+          "title": "active learning",
+          "order": 9
+        },
+        {
+          "topic_id": "ml-fundamentals-curriculum-learning",
+          "title": "curriculum learning",
+          "order": 10
+        },
+        {
+          "topic_id": "ml-fundamentals-associative-learning",
+          "title": "associative learning",
+          "order": 11
+        },
+        {
+          "topic_id": "ml-fundamentals-probabilistic-learning",
+          "title": "probabilistic learning",
+          "order": 12
+        },
+        {
+          "topic_id": "ml-fundamentals-generative-vs-discriminative-models",
+          "title": "generative vs discriminative models",
+          "order": 13
+        },
+        {
+          "topic_id": "ml-fundamentals-predictive-vs-decision-models",
+          "title": "predictive vs decision models",
+          "order": 14
+        },
+        {
+          "topic_id": "ml-fundamentals-bias-variance-tradeoff",
+          "title": "bias-variance tradeoff",
+          "order": 15
+        },
+        {
+          "topic_id": "ml-fundamentals-overfitting-and-underfitting",
+          "title": "overfitting & underfitting",
+          "order": 16
+        },
+        {
+          "topic_id": "ml-fundamentals-regularization",
+          "title": "regularization",
+          "order": 17
+        },
+        {
+          "topic_id": "ml-fundamentals-feature-engineering",
+          "title": "feature engineering",
+          "order": 18
+        },
+        {
+          "topic_id": "ml-fundamentals-feature-selection",
+          "title": "feature selection",
+          "order": 19
+        },
+        {
+          "topic_id": "ml-fundamentals-cross-validation",
+          "title": "cross validation",
+          "order": 20
+        },
+        {
+          "topic_id": "ml-fundamentals-uncertainty-estimation",
+          "title": "uncertainty estimation",
+          "order": 21
+        },
+        {
+          "topic_id": "ml-fundamentals-calibration",
+          "title": "calibration",
+          "order": 22
+        },
+        {
+          "topic_id": "ml-fundamentals-data-augmentation",
+          "title": "data augmentation",
+          "order": 23
+        },
+        {
+          "topic_id": "ml-fundamentals-synthetic-data-generation",
+          "title": "synthetic data generation",
+          "order": 24
+        },
+        {
+          "topic_id": "ml-fundamentals-class-imbalance-handling",
+          "title": "class imbalance handling",
+          "order": 25
+        }
+      ],
+      "subchapters": []
+    },
+    {
+      "chapter_id": "ml-classical-machine-learning",
+      "title": "CLASSICAL MACHINE LEARNING",
+      "order": 2,
+      "topics": [
+        {
+          "topic_id": "ml-classical-machine-learning-linear-regression",
+          "title": "linear regression",
+          "order": 1
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-logistic-regression",
+          "title": "logistic regression",
+          "order": 2
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-ridge-regression",
+          "title": "ridge regression",
+          "order": 3
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-lasso-regression",
+          "title": "lasso regression",
+          "order": 4
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-elastic-net",
+          "title": "elastic net",
+          "order": 5
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-decision-trees",
+          "title": "decision trees",
+          "order": 6
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-random-forests",
+          "title": "random forests",
+          "order": 7
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-gradient-boosting",
+          "title": "gradient boosting",
+          "order": 8
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-xgboost",
+          "title": "XGBoost",
+          "order": 9
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-lightgbm",
+          "title": "LightGBM",
+          "order": 10
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-catboost",
+          "title": "CatBoost",
+          "order": 11
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-svm",
+          "title": "SVM",
+          "order": 12
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-ls-svm",
+          "title": "LS-SVM",
+          "order": 13
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-naive-bayes",
+          "title": "Naive Bayes",
+          "order": 14
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-knn",
+          "title": "kNN",
+          "order": 15
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-clustering",
+          "title": "clustering",
+          "order": 16
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-pca",
+          "title": "PCA",
+          "order": 17
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-t-sne",
+          "title": "t-SNE",
+          "order": 18
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-umap",
+          "title": "UMAP",
+          "order": 19
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-anomaly-detection",
+          "title": "anomaly detection",
+          "order": 20
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-recommendation-systems",
+          "title": "recommendation systems",
+          "order": 21
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-ranking-systems",
+          "title": "ranking systems",
+          "order": 22
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-markov-models",
+          "title": "Markov models",
+          "order": 23
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-bayesian-networks",
+          "title": "Bayesian networks",
+          "order": 24
+        },
+        {
+          "topic_id": "ml-classical-machine-learning-gaussian-mixture-models",
+          "title": "Gaussian mixture models",
+          "order": 25
+        }
+      ],
+      "subchapters": []
+    },
+    {
+      "chapter_id": "ml-deep-learning",
+      "title": "DEEP LEARNING",
+      "order": 3,
+      "topics": [
+        {
+          "topic_id": "ml-deep-learning-neural-networks",
+          "title": "neural networks",
+          "order": 1
+        },
+        {
+          "topic_id": "ml-deep-learning-perceptrons",
+          "title": "perceptrons",
+          "order": 2
+        },
+        {
+          "topic_id": "ml-deep-learning-backpropagation",
+          "title": "backpropagation",
+          "order": 3
+        },
+        {
+          "topic_id": "ml-deep-learning-gradient-descent",
+          "title": "gradient descent",
+          "order": 4
+        },
+        {
+          "topic_id": "ml-deep-learning-sgd",
+          "title": "SGD",
+          "order": 5
+        },
+        {
+          "topic_id": "ml-deep-learning-adamw",
+          "title": "AdamW",
+          "order": 6
+        },
+        {
+          "topic_id": "ml-deep-learning-rmsprop",
+          "title": "RMSProp",
+          "order": 7
+        },
+        {
+          "topic_id": "ml-deep-learning-activation-functions",
+          "title": "activation functions",
+          "order": 8
+        },
+        {
+          "topic_id": "ml-deep-learning-normalization-layers",
+          "title": "normalization layers",
+          "order": 9
+        },
+        {
+          "topic_id": "ml-deep-learning-residual-connections",
+          "title": "residual connections",
+          "order": 10
+        },
+        {
+          "topic_id": "ml-deep-learning-dropout",
+          "title": "dropout",
+          "order": 11
+        },
+        {
+          "topic_id": "ml-deep-learning-cnns",
+          "title": "CNNs",
+          "order": 12
+        },
+        {
+          "topic_id": "ml-deep-learning-resnet",
+          "title": "ResNet",
+          "order": 13
+        },
+        {
+          "topic_id": "ml-deep-learning-efficientnet",
+          "title": "EfficientNet",
+          "order": 14
+        },
+        {
+          "topic_id": "ml-deep-learning-vision-transformers",
+          "title": "Vision Transformers",
+          "order": 15
+        },
+        {
+          "topic_id": "ml-deep-learning-rnns",
+          "title": "RNNs",
+          "order": 16
+        },
+        {
+          "topic_id": "ml-deep-learning-lstms",
+          "title": "LSTMs",
+          "order": 17
+        },
+        {
+          "topic_id": "ml-deep-learning-grus",
+          "title": "GRUs",
+          "order": 18
+        },
+        {
+          "topic_id": "ml-deep-learning-seq2seq-models",
+          "title": "seq2seq models",
+          "order": 19
+        },
+        {
+          "topic_id": "ml-deep-learning-autoencoders",
+          "title": "autoencoders",
+          "order": 20
+        },
+        {
+          "topic_id": "ml-deep-learning-vaes",
+          "title": "VAEs",
+          "order": 21
+        },
+        {
+          "topic_id": "ml-deep-learning-gans",
+          "title": "GANs",
+          "order": 22
+        },
+        {
+          "topic_id": "ml-deep-learning-diffusion-models",
+          "title": "diffusion models",
+          "order": 23
+        },
+        {
+          "topic_id": "ml-deep-learning-multimodal-deep-learning",
+          "title": "multimodal deep learning",
+          "order": 24
+        },
+        {
+          "topic_id": "ml-deep-learning-neural-architecture-search",
+          "title": "neural architecture search",
+          "order": 25
+        }
+      ],
+      "subchapters": []
+    },
+    {
+      "chapter_id": "ml-types-of-attention",
+      "title": "TYPES OF ATTENTION",
+      "order": 4,
+      "topics": [
+        {
+          "topic_id": "ml-types-of-attention-self-attention",
+          "title": "self-attention",
+          "order": 1
+        },
+        {
+          "topic_id": "ml-types-of-attention-cross-attention",
+          "title": "cross-attention",
+          "order": 2
+        },
+        {
+          "topic_id": "ml-types-of-attention-multi-head-attention-mha",
+          "title": "multi-head attention (MHA)",
+          "order": 3
+        },
+        {
+          "topic_id": "ml-types-of-attention-multi-query-attention-mqa",
+          "title": "multi-query attention (MQA)",
+          "order": 4
+        },
+        {
+          "topic_id": "ml-types-of-attention-grouped-query-attention-gqa",
+          "title": "grouped-query attention (GQA)",
+          "order": 5
+        },
+        {
+          "topic_id": "ml-types-of-attention-latent-attention",
+          "title": "latent attention",
+          "order": 6
+        },
+        {
+          "topic_id": "ml-types-of-attention-sparse-attention",
+          "title": "sparse attention",
+          "order": 7
+        },
+        {
+          "topic_id": "ml-types-of-attention-local-attention",
+          "title": "local attention",
+          "order": 8
+        },
+        {
+          "topic_id": "ml-types-of-attention-global-attention",
+          "title": "global attention",
+          "order": 9
+        },
+        {
+          "topic_id": "ml-types-of-attention-sliding-window-attention",
+          "title": "sliding window attention",
+          "order": 10
+        },
+        {
+          "topic_id": "ml-types-of-attention-chunked-attention",
+          "title": "chunked attention",
+          "order": 11
+        },
+        {
+          "topic_id": "ml-types-of-attention-linear-attention",
+          "title": "linear attention",
+          "order": 12
+        },
+        {
+          "topic_id": "ml-types-of-attention-kernelized-attention",
+          "title": "kernelized attention",
+          "order": 13
+        },
+        {
+          "topic_id": "ml-types-of-attention-recurrent-attention",
+          "title": "recurrent attention",
+          "order": 14
+        },
+        {
+          "topic_id": "ml-types-of-attention-hierarchical-attention",
+          "title": "hierarchical attention",
+          "order": 15
+        },
+        {
+          "topic_id": "ml-types-of-attention-deformable-attention",
+          "title": "deformable attention",
+          "order": 16
+        },
+        {
+          "topic_id": "ml-types-of-attention-additive-attention",
+          "title": "additive attention",
+          "order": 17
+        },
+        {
+          "topic_id": "ml-types-of-attention-multiplicative-attention",
+          "title": "multiplicative attention",
+          "order": 18
+        },
+        {
+          "topic_id": "ml-types-of-attention-scaled-dot-product-attention",
+          "title": "scaled dot-product attention",
+          "order": 19
+        },
+        {
+          "topic_id": "ml-types-of-attention-causal-attention",
+          "title": "causal attention",
+          "order": 20
+        },
+        {
+          "topic_id": "ml-types-of-attention-bidirectional-attention",
+          "title": "bidirectional attention",
+          "order": 21
+        },
+        {
+          "topic_id": "ml-types-of-attention-masked-attention",
+          "title": "masked attention",
+          "order": 22
+        },
+        {
+          "topic_id": "ml-types-of-attention-memory-attention",
+          "title": "memory attention",
+          "order": 23
+        },
+        {
+          "topic_id": "ml-types-of-attention-retrieval-attention",
+          "title": "retrieval attention",
+          "order": 24
+        },
+        {
+          "topic_id": "ml-types-of-attention-neighborhood-attention",
+          "title": "neighborhood attention",
+          "order": 25
+        },
+        {
+          "topic_id": "ml-types-of-attention-performer-attention",
+          "title": "Performer attention",
+          "order": 26
+        },
+        {
+          "topic_id": "ml-types-of-attention-linformer-attention",
+          "title": "Linformer attention",
+          "order": 27
+        },
+        {
+          "topic_id": "ml-types-of-attention-longformer-attention",
+          "title": "Longformer attention",
+          "order": 28
+        },
+        {
+          "topic_id": "ml-types-of-attention-bigbird-attention",
+          "title": "BigBird attention",
+          "order": 29
+        },
+        {
+          "topic_id": "ml-types-of-attention-reformer-attention",
+          "title": "Reformer attention",
+          "order": 30
+        },
+        {
+          "topic_id": "ml-types-of-attention-nystr\u00f6m-attention",
+          "title": "Nystr\u00f6m attention",
+          "order": 31
+        },
+        {
+          "topic_id": "ml-types-of-attention-sinkhorn-attention",
+          "title": "Sinkhorn attention",
+          "order": 32
+        },
+        {
+          "topic_id": "ml-types-of-attention-ring-attention",
+          "title": "ring attention",
+          "order": 33
+        },
+        {
+          "topic_id": "ml-types-of-attention-paged-attention",
+          "title": "paged attention",
+          "order": 34
+        },
+        {
+          "topic_id": "ml-types-of-attention-flashattention-v1",
+          "title": "FlashAttention v1",
+          "order": 35
+        },
+        {
+          "topic_id": "ml-types-of-attention-flashattention-v2",
+          "title": "FlashAttention v2",
+          "order": 36
+        },
+        {
+          "topic_id": "ml-types-of-attention-flashattention-v3",
+          "title": "FlashAttention v3",
+          "order": 37
+        },
+        {
+          "topic_id": "ml-types-of-attention-adaptive-attention-span",
+          "title": "adaptive attention span",
+          "order": 38
+        },
+        {
+          "topic_id": "ml-types-of-attention-routing-attention",
+          "title": "routing attention",
+          "order": 39
+        },
+        {
+          "topic_id": "ml-types-of-attention-multimodal-attention",
+          "title": "multimodal attention",
+          "order": 40
+        },
+        {
+          "topic_id": "ml-types-of-attention-graph-attention",
+          "title": "graph attention",
+          "order": 41
+        },
+        {
+          "topic_id": "ml-types-of-attention-temporal-attention",
+          "title": "temporal attention",
+          "order": 42
+        },
+        {
+          "topic_id": "ml-types-of-attention-triplet-attention",
+          "title": "triplet attention",
+          "order": 43
+        },
+        {
+          "topic_id": "ml-types-of-attention-quadruplet-attention",
+          "title": "quadruplet attention",
+          "order": 44
+        },
+        {
+          "topic_id": "ml-types-of-attention-channel-attention",
+          "title": "channel attention",
+          "order": 45
+        },
+        {
+          "topic_id": "ml-types-of-attention-spatial-attention",
+          "title": "spatial attention",
+          "order": 46
+        },
+        {
+          "topic_id": "ml-types-of-attention-squeeze-and-excitation-attention",
+          "title": "squeeze-and-excitation attention",
+          "order": 47
+        },
+        {
+          "topic_id": "ml-types-of-attention-coordinate-attention",
+          "title": "coordinate attention",
+          "order": 48
+        },
+        {
+          "topic_id": "ml-types-of-attention-criss-cross-attention",
+          "title": "criss-cross attention",
+          "order": 49
+        },
+        {
+          "topic_id": "ml-types-of-attention-moba-attention",
+          "title": "MoBA attention",
+          "order": 50
+        }
+      ],
+      "subchapters": []
+    },
+    {
+      "chapter_id": "ml-activation-functions",
+      "title": "ACTIVATION FUNCTIONS",
+      "order": 5,
+      "topics": [
+        {
+          "topic_id": "ml-activation-functions-sigmoid",
+          "title": "sigmoid",
+          "order": 1
+        },
+        {
+          "topic_id": "ml-activation-functions-tanh",
+          "title": "tanh",
+          "order": 2
+        },
+        {
+          "topic_id": "ml-activation-functions-relu",
+          "title": "ReLU",
+          "order": 3
+        },
+        {
+          "topic_id": "ml-activation-functions-leaky-relu",
+          "title": "Leaky ReLU",
+          "order": 4
+        },
+        {
+          "topic_id": "ml-activation-functions-prelu",
+          "title": "PReLU",
+          "order": 5
+        },
+        {
+          "topic_id": "ml-activation-functions-elu",
+          "title": "ELU",
+          "order": 6
+        },
+        {
+          "topic_id": "ml-activation-functions-selu",
+          "title": "SELU",
+          "order": 7
+        },
+        {
+          "topic_id": "ml-activation-functions-gelu",
+          "title": "GELU",
+          "order": 8
+        },
+        {
+          "topic_id": "ml-activation-functions-swiglu",
+          "title": "SwiGLU",
+          "order": 9
+        },
+        {
+          "topic_id": "ml-activation-functions-geglu",
+          "title": "GEGLU",
+          "order": 10
+        },
+        {
+          "topic_id": "ml-activation-functions-reglu",
+          "title": "ReGLU",
+          "order": 11
+        },
+        {
+          "topic_id": "ml-activation-functions-glu",
+          "title": "GLU",
+          "order": 12
+        },
+        {
+          "topic_id": "ml-activation-functions-mish",
+          "title": "Mish",
+          "order": 13
+        },
+        {
+          "topic_id": "ml-activation-functions-swish",
+          "title": "Swish",
+          "order": 14
+        },
+        {
+          "topic_id": "ml-activation-functions-softplus",
+          "title": "Softplus",
+          "order": 15
+        },
+        {
+          "topic_id": "ml-activation-functions-softsign",
+          "title": "Softsign",
+          "order": 16
+        },
+        {
+          "topic_id": "ml-activation-functions-hardswish",
+          "title": "HardSwish",
+          "order": 17
+        },
+        {
+          "topic_id": "ml-activation-functions-hardsigmoid",
+          "title": "HardSigmoid",
+          "order": 18
+        },
+        {
+          "topic_id": "ml-activation-functions-maxout",
+          "title": "Maxout",
+          "order": 19
+        },
+        {
+          "topic_id": "ml-activation-functions-snake-activation",
+          "title": "Snake activation",
+          "order": 20
+        },
+        {
+          "topic_id": "ml-activation-functions-sinusoidal-activations-siren",
+          "title": "sinusoidal activations (SIREN)",
+          "order": 21
+        },
+        {
+          "topic_id": "ml-activation-functions-gated-activations",
+          "title": "gated activations",
+          "order": 22
+        },
+        {
+          "topic_id": "ml-activation-functions-identity-activation",
+          "title": "identity activation",
+          "order": 23
+        },
+        {
+          "topic_id": "ml-activation-functions-binary-step",
+          "title": "binary step",
+          "order": 24
+        },
+        {
+          "topic_id": "ml-activation-functions-softmax",
+          "title": "softmax",
+          "order": 25
+        },
+        {
+          "topic_id": "ml-activation-functions-sparsemax",
+          "title": "sparsemax",
+          "order": 26
+        },
+        {
+          "topic_id": "ml-activation-functions-entmax",
+          "title": "entmax",
+          "order": 27
+        },
+        {
+          "topic_id": "ml-activation-functions-silu",
+          "title": "SiLU",
+          "order": 28
+        },
+        {
+          "topic_id": "ml-activation-functions-bent-identity",
+          "title": "bent identity",
+          "order": 29
+        },
+        {
+          "topic_id": "ml-activation-functions-adaptive-activation-functions",
+          "title": "adaptive activation functions",
+          "order": 30
+        }
+      ],
+      "subchapters": []
+    },
+    {
+      "chapter_id": "ml-nlp-llm",
+      "title": "NLP / LLM",
+      "order": 6,
+      "topics": [
+        {
+          "topic_id": "ml-nlp-llm-transformers",
+          "title": "transformers",
+          "order": 1
+        },
+        {
+          "topic_id": "ml-nlp-llm-qkv-mechanism",
+          "title": "QKV mechanism",
+          "order": 2
+        },
+        {
+          "topic_id": "ml-nlp-llm-positional-embeddings",
+          "title": "positional embeddings",
+          "order": 3
+        },
+        {
+          "topic_id": "ml-nlp-llm-rope",
+          "title": "RoPE",
+          "order": 4
+        },
+        {
+          "topic_id": "ml-nlp-llm-alibi",
+          "title": "ALiBi",
+          "order": 5
+        },
+        {
+          "topic_id": "ml-nlp-llm-tokenization",
+          "title": "tokenization",
+          "order": 6
+        },
+        {
+          "topic_id": "ml-nlp-llm-bpe",
+          "title": "BPE",
+          "order": 7
+        },
+        {
+          "topic_id": "ml-nlp-llm-sentencepiece",
+          "title": "sentencepiece",
+          "order": 8
+        },
+        {
+          "topic_id": "ml-nlp-llm-wordpiece",
+          "title": "WordPiece",
+          "order": 9
+        },
+        {
+          "topic_id": "ml-nlp-llm-autoregressive-decoding",
+          "title": "autoregressive decoding",
+          "order": 10
+        },
+        {
+          "topic_id": "ml-nlp-llm-encoder-only-models",
+          "title": "encoder-only models",
+          "order": 11
+        },
+        {
+          "topic_id": "ml-nlp-llm-decoder-only-models",
+          "title": "decoder-only models",
+          "order": 12
+        },
+        {
+          "topic_id": "ml-nlp-llm-encoder-decoder-models",
+          "title": "encoder-decoder models",
+          "order": 13
+        },
+        {
+          "topic_id": "ml-nlp-llm-bert",
+          "title": "BERT",
+          "order": 14
+        },
+        {
+          "topic_id": "ml-nlp-llm-gpt",
+          "title": "GPT",
+          "order": 15
+        },
+        {
+          "topic_id": "ml-nlp-llm-t5",
+          "title": "T5",
+          "order": 16
+        },
+        {
+          "topic_id": "ml-nlp-llm-instruction-tuning",
+          "title": "instruction tuning",
+          "order": 17
+        },
+        {
+          "topic_id": "ml-nlp-llm-fine-tuning",
+          "title": "fine-tuning",
+          "order": 18
+        },
+        {
+          "topic_id": "ml-nlp-llm-rlhf",
+          "title": "RLHF",
+          "order": 19
+        },
+        {
+          "topic_id": "ml-nlp-llm-dpo",
+          "title": "DPO",
+          "order": 20
+        },
+        {
+          "topic_id": "ml-nlp-llm-reward-modeling",
+          "title": "reward modeling",
+          "order": 21
+        },
+        {
+          "topic_id": "ml-nlp-llm-constitutional-ai",
+          "title": "constitutional AI",
+          "order": 22
+        },
+        {
+          "topic_id": "ml-nlp-llm-in-context-learning",
+          "title": "in-context learning",
+          "order": 23
+        },
+        {
+          "topic_id": "ml-nlp-llm-chain-of-thought-prompting",
+          "title": "chain-of-thought prompting",
+          "order": 24
+        },
+        {
+          "topic_id": "ml-nlp-llm-tree-of-thought-reasoning",
+          "title": "tree-of-thought reasoning",
+          "order": 25
+        },
+        {
+          "topic_id": "ml-nlp-llm-graph-of-thought-reasoning",
+          "title": "graph-of-thought reasoning",
+          "order": 26
+        },
+        {
+          "topic_id": "ml-nlp-llm-self-consistency-decoding",
+          "title": "self-consistency decoding",
+          "order": 27
+        },
+        {
+          "topic_id": "ml-nlp-llm-reasoning-tokens",
+          "title": "reasoning tokens",
+          "order": 28
+        },
+        {
+          "topic_id": "ml-nlp-llm-speculative-decoding",
+          "title": "speculative decoding",
+          "order": 29
+        },
+        {
+          "topic_id": "ml-nlp-llm-beam-search",
+          "title": "beam search",
+          "order": 30
+        },
+        {
+          "topic_id": "ml-nlp-llm-top-k-sampling",
+          "title": "top-k sampling",
+          "order": 31
+        },
+        {
+          "topic_id": "ml-nlp-llm-top-p-sampling",
+          "title": "top-p sampling",
+          "order": 32
+        },
+        {
+          "topic_id": "ml-nlp-llm-constrained-decoding",
+          "title": "constrained decoding",
+          "order": 33
+        },
+        {
+          "topic_id": "ml-nlp-llm-function-calling",
+          "title": "function calling",
+          "order": 34
+        },
+        {
+          "topic_id": "ml-nlp-llm-structured-outputs",
+          "title": "structured outputs",
+          "order": 35
+        },
+        {
+          "topic_id": "ml-nlp-llm-tool-calling",
+          "title": "tool calling",
+          "order": 36
+        },
+        {
+          "topic_id": "ml-nlp-llm-hallucination-mitigation",
+          "title": "hallucination mitigation",
+          "order": 37
+        },
+        {
+          "topic_id": "ml-nlp-llm-long-context-handling",
+          "title": "long-context handling",
+          "order": 38
+        },
+        {
+          "topic_id": "ml-nlp-llm-multilingual-llms",
+          "title": "multilingual LLMs",
+          "order": 39
+        },
+        {
+          "topic_id": "ml-nlp-llm-multimodal-llms",
+          "title": "multimodal LLMs",
+          "order": 40
+        }
+      ],
+      "subchapters": []
+    },
+    {
+      "chapter_id": "ml-rag-retrieval-systems",
+      "title": "RAG / RETRIEVAL SYSTEMS",
+      "order": 7,
+      "topics": [
+        {
+          "topic_id": "ml-rag-retrieval-systems-rag-pipelines",
+          "title": "RAG pipelines",
+          "order": 1
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-hybrid-search",
+          "title": "hybrid search",
+          "order": 2
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-bm25",
+          "title": "BM25",
+          "order": 3
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-dense-retrieval",
+          "title": "dense retrieval",
+          "order": 4
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-sparse-retrieval",
+          "title": "sparse retrieval",
+          "order": 5
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-semantic-search",
+          "title": "semantic search",
+          "order": 6
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-lexical-retrieval",
+          "title": "lexical retrieval",
+          "order": 7
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-cross-encoders",
+          "title": "cross encoders",
+          "order": 8
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-bi-encoders",
+          "title": "bi-encoders",
+          "order": 9
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-colbert",
+          "title": "ColBERT",
+          "order": 10
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-rerankers",
+          "title": "rerankers",
+          "order": 11
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-retrieval-compression",
+          "title": "retrieval compression",
+          "order": 12
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-semantic-caching",
+          "title": "semantic caching",
+          "order": 13
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-query-rewriting",
+          "title": "query rewriting",
+          "order": 14
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-query-expansion",
+          "title": "query expansion",
+          "order": 15
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-contextual-retrieval",
+          "title": "contextual retrieval",
+          "order": 16
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-raptor-rag",
+          "title": "RAPTOR RAG",
+          "order": 17
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-corrective-rag",
+          "title": "corrective RAG",
+          "order": 18
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-adaptive-rag",
+          "title": "adaptive RAG",
+          "order": 19
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-self-rag",
+          "title": "self-RAG",
+          "order": 20
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-graphrag",
+          "title": "GraphRAG",
+          "order": 21
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-lightrag",
+          "title": "LightRAG",
+          "order": 22
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-agentic-rag",
+          "title": "agentic RAG",
+          "order": 23
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-multimodal-rag",
+          "title": "multimodal RAG",
+          "order": 24
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-memory-rag",
+          "title": "memory RAG",
+          "order": 25
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-chunking-strategies",
+          "title": "chunking strategies",
+          "order": 26
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-small-to-big-chunking",
+          "title": "small-to-big chunking",
+          "order": 27
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-hierarchical-chunking",
+          "title": "hierarchical chunking",
+          "order": 28
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-metadata-filtering",
+          "title": "metadata filtering",
+          "order": 29
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-ocr-pipelines",
+          "title": "OCR pipelines",
+          "order": 30
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-document-parsing",
+          "title": "document parsing",
+          "order": 31
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-citation-grounding",
+          "title": "citation grounding",
+          "order": 32
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-retrieval-evaluation",
+          "title": "retrieval evaluation",
+          "order": 33
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-knowledge-graphs",
+          "title": "knowledge graphs",
+          "order": 34
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-graph-retrieval",
+          "title": "graph retrieval",
+          "order": 35
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-late-interaction-retrieval",
+          "title": "late interaction retrieval",
+          "order": 36
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-retrieval-latency-optimization",
+          "title": "retrieval latency optimization",
+          "order": 37
+        },
+        {
+          "topic_id": "ml-rag-retrieval-systems-vector-indexing-pipelines",
+          "title": "vector indexing pipelines",
+          "order": 38
+        }
+      ],
+      "subchapters": []
+    },
+    {
+      "chapter_id": "ml-embeddings",
+      "title": "EMBEDDINGS",
+      "order": 8,
+      "topics": [
+        {
+          "topic_id": "ml-embeddings-sentence-embeddings",
+          "title": "sentence embeddings",
+          "order": 1
+        },
+        {
+          "topic_id": "ml-embeddings-dense-embeddings",
+          "title": "dense embeddings",
+          "order": 2
+        },
+        {
+          "topic_id": "ml-embeddings-sparse-embeddings",
+          "title": "sparse embeddings",
+          "order": 3
+        },
+        {
+          "topic_id": "ml-embeddings-multimodal-embeddings",
+          "title": "multimodal embeddings",
+          "order": 4
+        },
+        {
+          "topic_id": "ml-embeddings-contrastive-learning",
+          "title": "contrastive learning",
+          "order": 5
+        },
+        {
+          "topic_id": "ml-embeddings-triplet-loss",
+          "title": "triplet loss",
+          "order": 6
+        },
+        {
+          "topic_id": "ml-embeddings-quadruplet-loss",
+          "title": "quadruplet loss",
+          "order": 7
+        },
+        {
+          "topic_id": "ml-embeddings-cosine-similarity",
+          "title": "cosine similarity",
+          "order": 8
+        },
+        {
+          "topic_id": "ml-embeddings-vector-similarity-search",
+          "title": "vector similarity search",
+          "order": 9
+        },
+        {
+          "topic_id": "ml-embeddings-ann-search",
+          "title": "ANN search",
+          "order": 10
+        },
+        {
+          "topic_id": "ml-embeddings-hnsw",
+          "title": "HNSW",
+          "order": 11
+        },
+        {
+          "topic_id": "ml-embeddings-faiss",
+          "title": "FAISS",
+          "order": 12
+        },
+        {
+          "topic_id": "ml-embeddings-scann",
+          "title": "ScaNN",
+          "order": 13
+        },
+        {
+          "topic_id": "ml-embeddings-embedding-compression",
+          "title": "embedding compression",
+          "order": 14
+        },
+        {
+          "topic_id": "ml-embeddings-matryoshka-representation-learning",
+          "title": "matryoshka representation learning",
+          "order": 15
+        },
+        {
+          "topic_id": "ml-embeddings-clip-embeddings",
+          "title": "CLIP embeddings",
+          "order": 16
+        },
+        {
+          "topic_id": "ml-embeddings-graph-embeddings",
+          "title": "graph embeddings",
+          "order": 17
+        },
+        {
+          "topic_id": "ml-embeddings-retrieval-embeddings",
+          "title": "retrieval embeddings",
+          "order": 18
+        },
+        {
+          "topic_id": "ml-embeddings-text-image-embeddings",
+          "title": "text-image embeddings",
+          "order": 19
+        },
+        {
+          "topic_id": "ml-embeddings-positional-embeddings",
+          "title": "positional embeddings",
+          "order": 20
+        },
+        {
+          "topic_id": "ml-embeddings-embedding-alignment",
+          "title": "embedding alignment",
+          "order": 21
+        },
+        {
+          "topic_id": "ml-embeddings-embedding-quantization",
+          "title": "embedding quantization",
+          "order": 22
+        },
+        {
+          "topic_id": "ml-embeddings-vector-databases",
+          "title": "vector databases",
+          "order": 23
+        },
+        {
+          "topic_id": "ml-embeddings-embedding-distillation",
+          "title": "embedding distillation",
+          "order": 24
+        },
+        {
+          "topic_id": "ml-embeddings-cross-lingual-embeddings",
+          "title": "cross-lingual embeddings",
+          "order": 25
+        }
+      ],
+      "subchapters": []
+    },
+    {
+      "chapter_id": "ml-training-systems",
+      "title": "TRAINING SYSTEMS",
+      "order": 9,
+      "topics": [
+        {
+          "topic_id": "ml-training-systems-distributed-training",
+          "title": "distributed training",
+          "order": 1
+        },
+        {
+          "topic_id": "ml-training-systems-ddp",
+          "title": "DDP",
+          "order": 2
+        },
+        {
+          "topic_id": "ml-training-systems-fsdp",
+          "title": "FSDP",
+          "order": 3
+        },
+        {
+          "topic_id": "ml-training-systems-deepspeed",
+          "title": "DeepSpeed",
+          "order": 4
+        },
+        {
+          "topic_id": "ml-training-systems-zero-optimization",
+          "title": "ZeRO optimization",
+          "order": 5
+        },
+        {
+          "topic_id": "ml-training-systems-tensor-parallelism",
+          "title": "tensor parallelism",
+          "order": 6
+        },
+        {
+          "topic_id": "ml-training-systems-pipeline-parallelism",
+          "title": "pipeline parallelism",
+          "order": 7
+        },
+        {
+          "topic_id": "ml-training-systems-expert-parallelism",
+          "title": "expert parallelism",
+          "order": 8
+        },
+        {
+          "topic_id": "ml-training-systems-gradient-accumulation",
+          "title": "gradient accumulation",
+          "order": 9
+        },
+        {
+          "topic_id": "ml-training-systems-mixed-precision-training",
+          "title": "mixed precision training",
+          "order": 10
+        },
+        {
+          "topic_id": "ml-training-systems-fp8-training",
+          "title": "FP8 training",
+          "order": 11
+        },
+        {
+          "topic_id": "ml-training-systems-adaptive-batch-sizing",
+          "title": "adaptive batch sizing",
+          "order": 12
+        },
+        {
+          "topic_id": "ml-training-systems-curriculum-data-scheduling",
+          "title": "curriculum data scheduling",
+          "order": 13
+        },
+        {
+          "topic_id": "ml-training-systems-checkpoint-sharding",
+          "title": "checkpoint sharding",
+          "order": 14
+        },
+        {
+          "topic_id": "ml-training-systems-activation-checkpointing",
+          "title": "activation checkpointing",
+          "order": 15
+        },
+        {
+          "topic_id": "ml-training-systems-cuda-graphs",
+          "title": "CUDA graphs",
+          "order": 16
+        },
+        {
+          "topic_id": "ml-training-systems-fused-kernels",
+          "title": "fused kernels",
+          "order": 17
+        },
+        {
+          "topic_id": "ml-training-systems-flashattention",
+          "title": "FlashAttention",
+          "order": 18
+        },
+        {
+          "topic_id": "ml-training-systems-nccl",
+          "title": "NCCL",
+          "order": 19
+        },
+        {
+          "topic_id": "ml-training-systems-memory-optimization",
+          "title": "memory optimization",
+          "order": 20
+        },
+        {
+          "topic_id": "ml-training-systems-gradient-clipping",
+          "title": "gradient clipping",
+          "order": 21
+        },
+        {
+          "topic_id": "ml-training-systems-optimizer-sharding",
+          "title": "optimizer sharding",
+          "order": 22
+        },
+        {
+          "topic_id": "ml-training-systems-asynchronous-training",
+          "title": "asynchronous training",
+          "order": 23
+        },
+        {
+          "topic_id": "ml-training-systems-parameter-efficient-fine-tuning",
+          "title": "parameter-efficient fine-tuning",
+          "order": 24
+        },
+        {
+          "topic_id": "ml-training-systems-synthetic-pretraining",
+          "title": "synthetic pretraining",
+          "order": 25
+        }
+      ],
+      "subchapters": []
+    },
+    {
+      "chapter_id": "ml-inference-systems",
+      "title": "INFERENCE SYSTEMS",
+      "order": 10,
+      "topics": [
+        {
+          "topic_id": "ml-inference-systems-model-serving",
+          "title": "model serving",
+          "order": 1
+        },
+        {
+          "topic_id": "ml-inference-systems-batching",
+          "title": "batching",
+          "order": 2
+        },
+        {
+          "topic_id": "ml-inference-systems-dynamic-batching",
+          "title": "dynamic batching",
+          "order": 3
+        },
+        {
+          "topic_id": "ml-inference-systems-continuous-batching",
+          "title": "continuous batching",
+          "order": 4
+        },
+        {
+          "topic_id": "ml-inference-systems-speculative-decoding",
+          "title": "speculative decoding",
+          "order": 5
+        },
+        {
+          "topic_id": "ml-inference-systems-beam-search",
+          "title": "beam search",
+          "order": 6
+        },
+        {
+          "topic_id": "ml-inference-systems-kv-cache",
+          "title": "KV cache",
+          "order": 7
+        },
+        {
+          "topic_id": "ml-inference-systems-kv-cache-eviction",
+          "title": "KV cache eviction",
+          "order": 8
+        },
+        {
+          "topic_id": "ml-inference-systems-kv-cache-compression",
+          "title": "KV cache compression",
+          "order": 9
+        },
+        {
+          "topic_id": "ml-inference-systems-kv-cache-quantization",
+          "title": "KV cache quantization",
+          "order": 10
+        },
+        {
+          "topic_id": "ml-inference-systems-prefix-caching",
+          "title": "prefix caching",
+          "order": 11
+        },
+        {
+          "topic_id": "ml-inference-systems-paged-attention",
+          "title": "paged attention",
+          "order": 12
+        },
+        {
+          "topic_id": "ml-inference-systems-streaming-inference",
+          "title": "streaming inference",
+          "order": 13
+        },
+        {
+          "topic_id": "ml-inference-systems-tensorrt-llm",
+          "title": "TensorRT-LLM",
+          "order": 14
+        },
+        {
+          "topic_id": "ml-inference-systems-vllm",
+          "title": "vLLM",
+          "order": 15
+        },
+        {
+          "topic_id": "ml-inference-systems-sglang",
+          "title": "SGLang",
+          "order": 16
+        },
+        {
+          "topic_id": "ml-inference-systems-triton-inference-server",
+          "title": "Triton Inference Server",
+          "order": 17
+        },
+        {
+          "topic_id": "ml-inference-systems-onnx-runtime",
+          "title": "ONNX Runtime",
+          "order": 18
+        },
+        {
+          "topic_id": "ml-inference-systems-low-latency-inference",
+          "title": "low latency inference",
+          "order": 19
+        },
+        {
+          "topic_id": "ml-inference-systems-throughput-optimization",
+          "title": "throughput optimization",
+          "order": 20
+        },
+        {
+          "topic_id": "ml-inference-systems-edge-inference",
+          "title": "edge inference",
+          "order": 21
+        },
+        {
+          "topic_id": "ml-inference-systems-autoscaling-inference-systems",
+          "title": "autoscaling inference systems",
+          "order": 22
+        },
+        {
+          "topic_id": "ml-inference-systems-inference-graph-optimization",
+          "title": "inference graph optimization",
+          "order": 23
+        },
+        {
+          "topic_id": "ml-inference-systems-cuda-kernel-fusion",
+          "title": "CUDA kernel fusion",
+          "order": 24
+        },
+        {
+          "topic_id": "ml-inference-systems-memory-efficient-serving",
+          "title": "memory-efficient serving",
+          "order": 25
+        }
+      ],
+      "subchapters": []
+    },
+    {
+      "chapter_id": "ml-quantization-compression",
+      "title": "QUANTIZATION / COMPRESSION",
+      "order": 11,
+      "topics": [
+        {
+          "topic_id": "ml-quantization-compression-int8-quantization",
+          "title": "INT8 quantization",
+          "order": 1
+        },
+        {
+          "topic_id": "ml-quantization-compression-fp8-quantization",
+          "title": "FP8 quantization",
+          "order": 2
+        },
+        {
+          "topic_id": "ml-quantization-compression-gptq",
+          "title": "GPTQ",
+          "order": 3
+        },
+        {
+          "topic_id": "ml-quantization-compression-awq",
+          "title": "AWQ",
+          "order": 4
+        },
+        {
+          "topic_id": "ml-quantization-compression-gguf",
+          "title": "GGUF",
+          "order": 5
+        },
+        {
+          "topic_id": "ml-quantization-compression-smoothquant",
+          "title": "SmoothQuant",
+          "order": 6
+        },
+        {
+          "topic_id": "ml-quantization-compression-qlora",
+          "title": "QLoRA",
+          "order": 7
+        },
+        {
+          "topic_id": "ml-quantization-compression-quantization-aware-training",
+          "title": "quantization-aware training",
+          "order": 8
+        },
+        {
+          "topic_id": "ml-quantization-compression-post-training-quantization",
+          "title": "post-training quantization",
+          "order": 9
+        },
+        {
+          "topic_id": "ml-quantization-compression-activation-quantization",
+          "title": "activation quantization",
+          "order": 10
+        },
+        {
+          "topic_id": "ml-quantization-compression-weight-quantization",
+          "title": "weight quantization",
+          "order": 11
+        },
+        {
+          "topic_id": "ml-quantization-compression-dynamic-quantization",
+          "title": "dynamic quantization",
+          "order": 12
+        },
+        {
+          "topic_id": "ml-quantization-compression-static-quantization",
+          "title": "static quantization",
+          "order": 13
+        },
+        {
+          "topic_id": "ml-quantization-compression-kv-cache-quantization",
+          "title": "KV cache quantization",
+          "order": 14
+        },
+        {
+          "topic_id": "ml-quantization-compression-pruning",
+          "title": "pruning",
+          "order": 15
+        },
+        {
+          "topic_id": "ml-quantization-compression-sparsity",
+          "title": "sparsity",
+          "order": 16
+        },
+        {
+          "topic_id": "ml-quantization-compression-low-rank-approximation",
+          "title": "low-rank approximation",
+          "order": 17
+        },
+        {
+          "topic_id": "ml-quantization-compression-distillation",
+          "title": "distillation",
+          "order": 18
+        },
+        {
+          "topic_id": "ml-quantization-compression-model-compression",
+          "title": "model compression",
+          "order": 19
+        },
+        {
+          "topic_id": "ml-quantization-compression-weight-sharing",
+          "title": "weight sharing",
+          "order": 20
+        },
+        {
+          "topic_id": "ml-quantization-compression-tensor-decomposition",
+          "title": "tensor decomposition",
+          "order": 21
+        },
+        {
+          "topic_id": "ml-quantization-compression-lora",
+          "title": "LoRA",
+          "order": 22
+        },
+        {
+          "topic_id": "ml-quantization-compression-dora",
+          "title": "DoRA",
+          "order": 23
+        },
+        {
+          "topic_id": "ml-quantization-compression-adalora",
+          "title": "AdaLoRA",
+          "order": 24
+        },
+        {
+          "topic_id": "ml-quantization-compression-vera",
+          "title": "VeRA",
+          "order": 25
+        },
+        {
+          "topic_id": "ml-quantization-compression-ia3",
+          "title": "IA3",
+          "order": 26
+        },
+        {
+          "topic_id": "ml-quantization-compression-prefix-tuning",
+          "title": "prefix tuning",
+          "order": 27
+        },
+        {
+          "topic_id": "ml-quantization-compression-prompt-tuning",
+          "title": "prompt tuning",
+          "order": 28
+        },
+        {
+          "topic_id": "ml-quantization-compression-p-tuning-v2",
+          "title": "P-Tuning v2",
+          "order": 29
+        },
+        {
+          "topic_id": "ml-quantization-compression-adapters",
+          "title": "adapters",
+          "order": 30
+        },
+        {
+          "topic_id": "ml-quantization-compression-peft-methods",
+          "title": "PEFT methods",
+          "order": 31
+        }
+      ],
+      "subchapters": []
+    },
+    {
+      "chapter_id": "ml-vision",
+      "title": "VISION",
+      "order": 12,
+      "subchapters": [
+        {
+          "subchapter_id": "ml-vision-core-vision",
+          "title": "Core Vision",
+          "order": 1,
+          "topics": [
+            {
+              "topic_id": "ml-vision-core-vision-cnns",
+              "title": "CNNs",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-vision-core-vision-resnet",
+              "title": "ResNet",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-vision-core-vision-densenet",
+              "title": "DenseNet",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-vision-core-vision-efficientnet",
+              "title": "EfficientNet",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-vision-core-vision-convnext",
+              "title": "ConvNeXt",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-vision-core-vision-vision-transformers-vit",
+              "title": "Vision Transformers (ViT)",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-vision-core-vision-swin-transformer",
+              "title": "Swin Transformer",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-vision-core-vision-deit",
+              "title": "DeiT",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-vision-core-vision-maxvit",
+              "title": "MaxViT",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-vision-core-vision-hybrid-cnn-transformers",
+              "title": "hybrid CNN-transformers",
+              "order": 10
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-vision-object-detection",
+          "title": "Object Detection",
+          "order": 2,
+          "topics": [
+            {
+              "topic_id": "ml-vision-object-detection-r-cnn",
+              "title": "R-CNN",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-vision-object-detection-fast-r-cnn",
+              "title": "Fast R-CNN",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-vision-object-detection-faster-r-cnn",
+              "title": "Faster R-CNN",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-vision-object-detection-mask-r-cnn",
+              "title": "Mask R-CNN",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-vision-object-detection-cascade-r-cnn",
+              "title": "Cascade R-CNN",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-vision-object-detection-retinanet",
+              "title": "RetinaNet",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-vision-object-detection-yolo",
+              "title": "YOLO",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-vision-object-detection-yolov5-v8-v10-v11",
+              "title": "YOLOv5/v8/v10/v11",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-vision-object-detection-ssd",
+              "title": "SSD",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-vision-object-detection-efficientdet",
+              "title": "EfficientDet",
+              "order": 10
+            },
+            {
+              "topic_id": "ml-vision-object-detection-detr",
+              "title": "DETR",
+              "order": 11
+            },
+            {
+              "topic_id": "ml-vision-object-detection-deformable-detr",
+              "title": "Deformable DETR",
+              "order": 12
+            },
+            {
+              "topic_id": "ml-vision-object-detection-dino",
+              "title": "DINO",
+              "order": 13
+            },
+            {
+              "topic_id": "ml-vision-object-detection-dinov2",
+              "title": "DINOv2",
+              "order": 14
+            },
+            {
+              "topic_id": "ml-vision-object-detection-grounding-dino",
+              "title": "Grounding DINO",
+              "order": 15
+            },
+            {
+              "topic_id": "ml-vision-object-detection-rt-detr",
+              "title": "RT-DETR",
+              "order": 16
+            },
+            {
+              "topic_id": "ml-vision-object-detection-rf-detr",
+              "title": "RF-DETR",
+              "order": 17
+            },
+            {
+              "topic_id": "ml-vision-object-detection-owl-vit",
+              "title": "OWL-ViT",
+              "order": 18
+            },
+            {
+              "topic_id": "ml-vision-object-detection-open-vocabulary-detection",
+              "title": "open-vocabulary detection",
+              "order": 19
+            },
+            {
+              "topic_id": "ml-vision-object-detection-zero-shot-detection",
+              "title": "zero-shot detection",
+              "order": 20
+            },
+            {
+              "topic_id": "ml-vision-object-detection-real-time-detection-systems",
+              "title": "real-time detection systems",
+              "order": 21
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-vision-segmentation",
+          "title": "Segmentation",
+          "order": 3,
+          "topics": [
+            {
+              "topic_id": "ml-vision-segmentation-semantic-segmentation",
+              "title": "semantic segmentation",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-vision-segmentation-instance-segmentation",
+              "title": "instance segmentation",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-vision-segmentation-panoptic-segmentation",
+              "title": "panoptic segmentation",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-vision-segmentation-unet",
+              "title": "UNet",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-vision-segmentation-unet++",
+              "title": "UNet++",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-vision-segmentation-deeplab",
+              "title": "DeepLab",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-vision-segmentation-deeplabv3+",
+              "title": "DeepLabv3+",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-vision-segmentation-segformer",
+              "title": "SegFormer",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-vision-segmentation-sam",
+              "title": "SAM",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-vision-segmentation-sam2",
+              "title": "SAM2",
+              "order": 10
+            },
+            {
+              "topic_id": "ml-vision-segmentation-mobile-segmentation-models",
+              "title": "mobile segmentation models",
+              "order": 11
+            },
+            {
+              "topic_id": "ml-vision-segmentation-interactive-segmentation",
+              "title": "interactive segmentation",
+              "order": 12
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-vision-image-generation",
+          "title": "Image Generation",
+          "order": 4,
+          "topics": [
+            {
+              "topic_id": "ml-vision-image-generation-gans",
+              "title": "GANs",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-vision-image-generation-stylegan",
+              "title": "StyleGAN",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-vision-image-generation-stylegan2",
+              "title": "StyleGAN2",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-vision-image-generation-cyclegan",
+              "title": "CycleGAN",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-vision-image-generation-diffusion-models",
+              "title": "diffusion models",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-vision-image-generation-latent-diffusion",
+              "title": "latent diffusion",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-vision-image-generation-stable-diffusion",
+              "title": "Stable Diffusion",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-vision-image-generation-sdxl",
+              "title": "SDXL",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-vision-image-generation-flux",
+              "title": "Flux",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-vision-image-generation-rectified-flow-models",
+              "title": "rectified flow models",
+              "order": 10
+            },
+            {
+              "topic_id": "ml-vision-image-generation-consistency-models",
+              "title": "consistency models",
+              "order": 11
+            },
+            {
+              "topic_id": "ml-vision-image-generation-flow-matching",
+              "title": "flow matching",
+              "order": 12
+            },
+            {
+              "topic_id": "ml-vision-image-generation-dit-diffusion-transformers",
+              "title": "DiT (Diffusion Transformers)",
+              "order": 13
+            },
+            {
+              "topic_id": "ml-vision-image-generation-controlnet",
+              "title": "ControlNet",
+              "order": 14
+            },
+            {
+              "topic_id": "ml-vision-image-generation-ip-adapter",
+              "title": "IP-Adapter",
+              "order": 15
+            },
+            {
+              "topic_id": "ml-vision-image-generation-image-inpainting",
+              "title": "image inpainting",
+              "order": 16
+            },
+            {
+              "topic_id": "ml-vision-image-generation-image-outpainting",
+              "title": "image outpainting",
+              "order": 17
+            },
+            {
+              "topic_id": "ml-vision-image-generation-text-to-image",
+              "title": "text-to-image",
+              "order": 18
+            },
+            {
+              "topic_id": "ml-vision-image-generation-image-to-image",
+              "title": "image-to-image",
+              "order": 19
+            },
+            {
+              "topic_id": "ml-vision-image-generation-image-to-video",
+              "title": "image-to-video",
+              "order": 20
+            },
+            {
+              "topic_id": "ml-vision-image-generation-video-diffusion",
+              "title": "video diffusion",
+              "order": 21
+            },
+            {
+              "topic_id": "ml-vision-image-generation-consistency-distillation",
+              "title": "consistency distillation",
+              "order": 22
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-vision-multimodal-vision",
+          "title": "Multimodal Vision",
+          "order": 5,
+          "topics": [
+            {
+              "topic_id": "ml-vision-multimodal-vision-clip",
+              "title": "CLIP",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-vision-multimodal-vision-siglip",
+              "title": "SigLIP",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-vision-multimodal-vision-align",
+              "title": "ALIGN",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-vision-multimodal-vision-flamingo",
+              "title": "Flamingo",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-vision-multimodal-vision-kosmos",
+              "title": "Kosmos",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-vision-multimodal-vision-llava",
+              "title": "LLaVA",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-vision-multimodal-vision-qwen-vl",
+              "title": "Qwen-VL",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-vision-multimodal-vision-gpt-4o-vision",
+              "title": "GPT-4o vision",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-vision-multimodal-vision-gemini-vision",
+              "title": "Gemini vision",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-vision-multimodal-vision-claude-vision",
+              "title": "Claude Vision",
+              "order": 10
+            },
+            {
+              "topic_id": "ml-vision-multimodal-vision-visual-question-answering",
+              "title": "visual question answering",
+              "order": 11
+            },
+            {
+              "topic_id": "ml-vision-multimodal-vision-visual-grounding",
+              "title": "visual grounding",
+              "order": 12
+            },
+            {
+              "topic_id": "ml-vision-multimodal-vision-multimodal-embeddings",
+              "title": "multimodal embeddings",
+              "order": 13
+            },
+            {
+              "topic_id": "ml-vision-multimodal-vision-image-text-retrieval",
+              "title": "image-text retrieval",
+              "order": 14
+            },
+            {
+              "topic_id": "ml-vision-multimodal-vision-ocr-+-llm-systems",
+              "title": "OCR + LLM systems",
+              "order": 15
+            },
+            {
+              "topic_id": "ml-vision-multimodal-vision-vision-language-action-models-vla",
+              "title": "vision-language-action models (VLA)",
+              "order": 16
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-vision-ocr-document-ai",
+          "title": "OCR / Document AI",
+          "order": 6,
+          "topics": [
+            {
+              "topic_id": "ml-vision-ocr-document-ai-ocr-pipelines",
+              "title": "OCR pipelines",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-vision-ocr-document-ai-paddleocr",
+              "title": "PaddleOCR",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-vision-ocr-document-ai-trocr",
+              "title": "TrOCR",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-vision-ocr-document-ai-donut",
+              "title": "Donut",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-vision-ocr-document-ai-layoutlm",
+              "title": "LayoutLM",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-vision-ocr-document-ai-nougat",
+              "title": "Nougat",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-vision-ocr-document-ai-document-parsing",
+              "title": "document parsing",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-vision-ocr-document-ai-table-extraction",
+              "title": "table extraction",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-vision-ocr-document-ai-handwriting-recognition",
+              "title": "handwriting recognition",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-vision-ocr-document-ai-multimodal-document-understanding",
+              "title": "multimodal document understanding",
+              "order": 10
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-vision-video-understanding",
+          "title": "Video Understanding",
+          "order": 7,
+          "topics": [
+            {
+              "topic_id": "ml-vision-video-understanding-action-recognition",
+              "title": "action recognition",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-vision-video-understanding-temporal-transformers",
+              "title": "temporal transformers",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-vision-video-understanding-video-captioning",
+              "title": "video captioning",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-vision-video-understanding-video-summarization",
+              "title": "video summarization",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-vision-video-understanding-video-tracking",
+              "title": "video tracking",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-vision-video-understanding-multi-object-tracking",
+              "title": "multi-object tracking",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-vision-video-understanding-video-grounding",
+              "title": "video grounding",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-vision-video-understanding-event-detection",
+              "title": "event detection",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-vision-video-understanding-video-qa",
+              "title": "video QA",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-vision-video-understanding-realtime-video-analytics",
+              "title": "realtime video analytics",
+              "order": 10
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-vision-3d-vision",
+          "title": "3D Vision",
+          "order": 8,
+          "topics": [
+            {
+              "topic_id": "ml-vision-3d-vision-nerfs",
+              "title": "NeRFs",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-vision-3d-vision-gaussian-splatting",
+              "title": "Gaussian splatting",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-vision-3d-vision-3d-reconstruction",
+              "title": "3D reconstruction",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-vision-3d-vision-slam",
+              "title": "SLAM",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-vision-3d-vision-depth-estimation",
+              "title": "depth estimation",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-vision-3d-vision-monocular-depth",
+              "title": "monocular depth",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-vision-3d-vision-stereo-vision",
+              "title": "stereo vision",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-vision-3d-vision-point-cloud-processing",
+              "title": "point cloud processing",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-vision-3d-vision-occupancy-networks",
+              "title": "occupancy networks",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-vision-3d-vision-differentiable-rendering",
+              "title": "differentiable rendering",
+              "order": 10
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-vision-advanced-vision-topics",
+          "title": "Advanced Vision Topics",
+          "order": 9,
+          "topics": [
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-open-world-vision",
+              "title": "open-world vision",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-open-vocabulary-segmentation",
+              "title": "open-vocabulary segmentation",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-self-supervised-vision-learning",
+              "title": "self-supervised vision learning",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-mae-masked-autoencoders",
+              "title": "MAE (Masked Autoencoders)",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-jepa",
+              "title": "JEPA",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-world-models-for-vision",
+              "title": "world models for vision",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-synthetic-image-generation",
+              "title": "synthetic image generation",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-synthetic-video-generation",
+              "title": "synthetic video generation",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-visual-agents",
+              "title": "visual agents",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-robotics-vision",
+              "title": "robotics vision",
+              "order": 10
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-embodied-vision",
+              "title": "embodied vision",
+              "order": 11
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-spatial-reasoning",
+              "title": "spatial reasoning",
+              "order": 12
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-scene-graph-generation",
+              "title": "scene graph generation",
+              "order": 13
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-compositional-vision-reasoning",
+              "title": "compositional vision reasoning",
+              "order": 14
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-neural-rendering",
+              "title": "neural rendering",
+              "order": 15
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-edge-vision-systems",
+              "title": "edge vision systems",
+              "order": 16
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-low-light-enhancement",
+              "title": "low-light enhancement",
+              "order": 17
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-super-resolution",
+              "title": "super resolution",
+              "order": 18
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-visual-anomaly-detection",
+              "title": "visual anomaly detection",
+              "order": 19
+            },
+            {
+              "topic_id": "ml-vision-advanced-vision-topics-adversarial-vision-attacks",
+              "title": "adversarial vision attacks",
+              "order": 20
+            }
+          ]
+        }
+      ],
+      "topics": []
+    },
+    {
+      "chapter_id": "ml-speech-audio",
+      "title": "SPEECH / AUDIO",
+      "order": 13,
+      "subchapters": [
+        {
+          "subchapter_id": "ml-speech-audio-core-speech",
+          "title": "Core Speech",
+          "order": 1,
+          "topics": [
+            {
+              "topic_id": "ml-speech-audio-core-speech-asr-automatic-speech-recognition",
+              "title": "ASR (automatic speech recognition)",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-speech-audio-core-speech-tts-text-to-speech",
+              "title": "TTS (text-to-speech)",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-speech-audio-core-speech-stt-speech-to-text",
+              "title": "STT (speech-to-text)",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-speech-audio-core-speech-speech-synthesis",
+              "title": "speech synthesis",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-speech-audio-core-speech-speech-embeddings",
+              "title": "speech embeddings",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-speech-audio-core-speech-speech-enhancement",
+              "title": "speech enhancement",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-speech-audio-core-speech-noise-suppression",
+              "title": "noise suppression",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-speech-audio-core-speech-phoneme-modeling",
+              "title": "phoneme modeling",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-speech-audio-core-speech-multilingual-speech-systems",
+              "title": "multilingual speech systems",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-speech-audio-core-speech-streaming-speech-systems",
+              "title": "streaming speech systems",
+              "order": 10
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-speech-audio-frontier-speech-models",
+          "title": "Frontier Speech Models",
+          "order": 2,
+          "topics": [
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-whisper",
+              "title": "Whisper",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-whisper-large-v3",
+              "title": "Whisper large-v3",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-seamlessm4t",
+              "title": "SeamlessM4T",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-vall-e",
+              "title": "VALL-E",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-vall-e-x",
+              "title": "VALL-E X",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-audiolm",
+              "title": "AudioLM",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-musiclm",
+              "title": "MusicLM",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-bark",
+              "title": "Bark",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-speecht5",
+              "title": "SpeechT5",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-xtts",
+              "title": "XTTS",
+              "order": 10
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-voicebox",
+              "title": "Voicebox",
+              "order": 11
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-cosyvoice",
+              "title": "CosyVoice",
+              "order": 12
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-fish-speech",
+              "title": "Fish Speech",
+              "order": 13
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-parler-tts",
+              "title": "Parler-TTS",
+              "order": 14
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-suno",
+              "title": "Suno",
+              "order": 15
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-elevenlabs-style-architectures",
+              "title": "ElevenLabs-style architectures",
+              "order": 16
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-neural-codec-language-models",
+              "title": "neural codec language models",
+              "order": 17
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-speech-diffusion-models",
+              "title": "speech diffusion models",
+              "order": 18
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-audio-transformers",
+              "title": "audio transformers",
+              "order": 19
+            },
+            {
+              "topic_id": "ml-speech-audio-frontier-speech-models-multimodal-speech-language-models",
+              "title": "multimodal speech-language models",
+              "order": 20
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-speech-audio-voice-generation-cloning",
+          "title": "Voice Generation / Cloning",
+          "order": 3,
+          "topics": [
+            {
+              "topic_id": "ml-speech-audio-voice-generation-cloning-voice-cloning",
+              "title": "voice cloning",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-speech-audio-voice-generation-cloning-zero-shot-voice-cloning",
+              "title": "zero-shot voice cloning",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-speech-audio-voice-generation-cloning-speaker-adaptation",
+              "title": "speaker adaptation",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-speech-audio-voice-generation-cloning-speaker-embeddings",
+              "title": "speaker embeddings",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-speech-audio-voice-generation-cloning-voice-conversion",
+              "title": "voice conversion",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-speech-audio-voice-generation-cloning-emotional-speech-synthesis",
+              "title": "emotional speech synthesis",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-speech-audio-voice-generation-cloning-controllable-voice-synthesis",
+              "title": "controllable voice synthesis",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-speech-audio-voice-generation-cloning-personalized-tts",
+              "title": "personalized TTS",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-speech-audio-voice-generation-cloning-expressive-tts",
+              "title": "expressive TTS",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-speech-audio-voice-generation-cloning-multilingual-voice-cloning",
+              "title": "multilingual voice cloning",
+              "order": 10
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-speech-audio-audio-understanding",
+          "title": "Audio Understanding",
+          "order": 4,
+          "topics": [
+            {
+              "topic_id": "ml-speech-audio-audio-understanding-speaker-diarization",
+              "title": "speaker diarization",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-speech-audio-audio-understanding-speaker-verification",
+              "title": "speaker verification",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-speech-audio-audio-understanding-speaker-identification",
+              "title": "speaker identification",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-speech-audio-audio-understanding-emotion-recognition",
+              "title": "emotion recognition",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-speech-audio-audio-understanding-audio-event-detection",
+              "title": "audio event detection",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-speech-audio-audio-understanding-music-tagging",
+              "title": "music tagging",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-speech-audio-audio-understanding-acoustic-scene-classification",
+              "title": "acoustic scene classification",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-speech-audio-audio-understanding-sound-separation",
+              "title": "sound separation",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-speech-audio-audio-understanding-source-separation",
+              "title": "source separation",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-speech-audio-audio-understanding-audio-anomaly-detection",
+              "title": "audio anomaly detection",
+              "order": 10
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-speech-audio-music-ai",
+          "title": "Music AI",
+          "order": 5,
+          "topics": [
+            {
+              "topic_id": "ml-speech-audio-music-ai-music-generation",
+              "title": "music generation",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-speech-audio-music-ai-symbolic-music-generation",
+              "title": "symbolic music generation",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-speech-audio-music-ai-midi-transformers",
+              "title": "MIDI transformers",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-speech-audio-music-ai-music-diffusion",
+              "title": "music diffusion",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-speech-audio-music-ai-singing-voice-synthesis",
+              "title": "singing voice synthesis",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-speech-audio-music-ai-lyric-to-song-generation",
+              "title": "lyric-to-song generation",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-speech-audio-music-ai-stem-separation",
+              "title": "stem separation",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-speech-audio-music-ai-music-recommendation-systems",
+              "title": "music recommendation systems",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-speech-audio-music-ai-beat-tracking",
+              "title": "beat tracking",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-speech-audio-music-ai-harmony-modeling",
+              "title": "harmony modeling",
+              "order": 10
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-speech-audio-speech-agents-realtime-ai",
+          "title": "Speech Agents / Realtime AI",
+          "order": 6,
+          "topics": [
+            {
+              "topic_id": "ml-speech-audio-speech-agents-realtime-ai-realtime-conversational-ai",
+              "title": "realtime conversational AI",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-speech-audio-speech-agents-realtime-ai-low-latency-voice-agents",
+              "title": "low-latency voice agents",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-speech-audio-speech-agents-realtime-ai-streaming-asr",
+              "title": "streaming ASR",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-speech-audio-speech-agents-realtime-ai-duplex-voice-systems",
+              "title": "duplex voice systems",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-speech-audio-speech-agents-realtime-ai-interruption-handling",
+              "title": "interruption handling",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-speech-audio-speech-agents-realtime-ai-turn-taking-models",
+              "title": "turn-taking models",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-speech-audio-speech-agents-realtime-ai-conversational-memory-for-speech-agents",
+              "title": "conversational memory for speech agents",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-speech-audio-speech-agents-realtime-ai-speech-tool-calling-agents",
+              "title": "speech tool-calling agents",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-speech-audio-speech-agents-realtime-ai-multimodal-voice-assistants",
+              "title": "multimodal voice assistants",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-speech-audio-speech-agents-realtime-ai-realtime-translation-systems",
+              "title": "realtime translation systems",
+              "order": 10
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-speech-audio-audio-representation-learning",
+          "title": "Audio Representation Learning",
+          "order": 7,
+          "topics": [
+            {
+              "topic_id": "ml-speech-audio-audio-representation-learning-wav2vec",
+              "title": "wav2vec",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-speech-audio-audio-representation-learning-wav2vec-2-0",
+              "title": "wav2vec 2.0",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-speech-audio-audio-representation-learning-hubert",
+              "title": "HuBERT",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-speech-audio-audio-representation-learning-data2vec",
+              "title": "data2vec",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-speech-audio-audio-representation-learning-encodec",
+              "title": "EnCodec",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-speech-audio-audio-representation-learning-soundstream",
+              "title": "SoundStream",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-speech-audio-audio-representation-learning-clap-embeddings",
+              "title": "CLAP embeddings",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-speech-audio-audio-representation-learning-contrastive-audio-learning",
+              "title": "contrastive audio learning",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-speech-audio-audio-representation-learning-audio-tokenization",
+              "title": "audio tokenization",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-speech-audio-audio-representation-learning-semantic-audio-tokens",
+              "title": "semantic audio tokens",
+              "order": 10
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-speech-audio-advanced-speech-topics",
+          "title": "Advanced Speech Topics",
+          "order": 8,
+          "topics": [
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-codec-language-models",
+              "title": "codec language models",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-discrete-audio-tokens",
+              "title": "discrete audio tokens",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-speech-to-speech-translation",
+              "title": "speech-to-speech translation",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-voice-to-voice-systems",
+              "title": "voice-to-voice systems",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-voice-to-image-systems",
+              "title": "voice-to-image systems",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-talking-head-generation",
+              "title": "talking head generation",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-lip-sync-generation",
+              "title": "lip-sync generation",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-neural-vocoders",
+              "title": "neural vocoders",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-wavenet",
+              "title": "WaveNet",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-hifi-gan",
+              "title": "HiFi-GAN",
+              "order": 10
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-diffusion-vocoders",
+              "title": "diffusion vocoders",
+              "order": 11
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-cross-modal-audio-reasoning",
+              "title": "cross-modal audio reasoning",
+              "order": 12
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-embodied-voice-agents",
+              "title": "embodied voice agents",
+              "order": 13
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-spatial-audio-ai",
+              "title": "spatial audio AI",
+              "order": 14
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-binaural-audio-generation",
+              "title": "binaural audio generation",
+              "order": 15
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-audio-world-models",
+              "title": "audio world models",
+              "order": 16
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-acoustic-simulation-models",
+              "title": "acoustic simulation models",
+              "order": 17
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-federated-speech-learning",
+              "title": "federated speech learning",
+              "order": 18
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-personalized-speech-agents",
+              "title": "personalized speech agents",
+              "order": 19
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-speech-safety-systems",
+              "title": "speech safety systems",
+              "order": 20
+            },
+            {
+              "topic_id": "ml-speech-audio-advanced-speech-topics-deepfake-voice-detection",
+              "title": "deepfake voice detection",
+              "order": 21
+            }
+          ]
+        }
+      ],
+      "topics": []
+    },
+    {
+      "chapter_id": "ml-reinforcement-learning",
+      "title": "REINFORCEMENT LEARNING",
+      "order": 14,
+      "topics": [
+        {
+          "topic_id": "ml-reinforcement-learning-q-learning",
+          "title": "Q-learning",
+          "order": 1
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-deep-q-networks",
+          "title": "Deep Q Networks",
+          "order": 2
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-policy-gradients",
+          "title": "policy gradients",
+          "order": 3
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-ppo",
+          "title": "PPO",
+          "order": 4
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-actor-critic-methods",
+          "title": "actor-critic methods",
+          "order": 5
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-bandits",
+          "title": "bandits",
+          "order": 6
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-offline-rl",
+          "title": "offline RL",
+          "order": 7
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-model-based-rl",
+          "title": "model-based RL",
+          "order": 8
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-exploration-vs-exploitation",
+          "title": "exploration vs exploitation",
+          "order": 9
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-reward-shaping",
+          "title": "reward shaping",
+          "order": 10
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-rlhf",
+          "title": "RLHF",
+          "order": 11
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-multi-agent-rl",
+          "title": "multi-agent RL",
+          "order": 12
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-hierarchical-rl",
+          "title": "hierarchical RL",
+          "order": 13
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-inverse-rl",
+          "title": "inverse RL",
+          "order": 14
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-imitation-learning",
+          "title": "imitation learning",
+          "order": 15
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-trajectory-optimization",
+          "title": "trajectory optimization",
+          "order": 16
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-monte-carlo-rl",
+          "title": "Monte Carlo RL",
+          "order": 17
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-temporal-difference-learning",
+          "title": "temporal difference learning",
+          "order": 18
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-environment-simulation",
+          "title": "environment simulation",
+          "order": 19
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-planning-agents",
+          "title": "planning agents",
+          "order": 20
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-decision-transformers",
+          "title": "decision transformers",
+          "order": 21
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-world-models",
+          "title": "world models",
+          "order": 22
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-reward-modeling",
+          "title": "reward modeling",
+          "order": 23
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-preference-optimization",
+          "title": "preference optimization",
+          "order": 24
+        },
+        {
+          "topic_id": "ml-reinforcement-learning-autonomous-control-systems",
+          "title": "autonomous control systems",
+          "order": 25
+        }
+      ],
+      "subchapters": []
+    },
+    {
+      "chapter_id": "ml-mlops",
+      "title": "MLOPS",
+      "order": 15,
+      "topics": [
+        {
+          "topic_id": "ml-mlops-ml-pipelines",
+          "title": "ML pipelines",
+          "order": 1
+        },
+        {
+          "topic_id": "ml-mlops-airflow",
+          "title": "Airflow",
+          "order": 2
+        },
+        {
+          "topic_id": "ml-mlops-kubeflow",
+          "title": "Kubeflow",
+          "order": 3
+        },
+        {
+          "topic_id": "ml-mlops-mlflow",
+          "title": "MLflow",
+          "order": 4
+        },
+        {
+          "topic_id": "ml-mlops-weights-and-biases",
+          "title": "Weights & Biases",
+          "order": 5
+        },
+        {
+          "topic_id": "ml-mlops-experiment-tracking",
+          "title": "experiment tracking",
+          "order": 6
+        },
+        {
+          "topic_id": "ml-mlops-model-registry",
+          "title": "model registry",
+          "order": 7
+        },
+        {
+          "topic_id": "ml-mlops-feature-stores",
+          "title": "feature stores",
+          "order": 8
+        },
+        {
+          "topic_id": "ml-mlops-deployment-pipelines",
+          "title": "deployment pipelines",
+          "order": 9
+        },
+        {
+          "topic_id": "ml-mlops-canary-deployment",
+          "title": "canary deployment",
+          "order": 10
+        },
+        {
+          "topic_id": "ml-mlops-a-b-testing",
+          "title": "A/B testing",
+          "order": 11
+        },
+        {
+          "topic_id": "ml-mlops-drift-detection",
+          "title": "drift detection",
+          "order": 12
+        },
+        {
+          "topic_id": "ml-mlops-observability",
+          "title": "observability",
+          "order": 13
+        },
+        {
+          "topic_id": "ml-mlops-monitoring",
+          "title": "monitoring",
+          "order": 14
+        },
+        {
+          "topic_id": "ml-mlops-rollback-systems",
+          "title": "rollback systems",
+          "order": 15
+        },
+        {
+          "topic_id": "ml-mlops-reproducibility",
+          "title": "reproducibility",
+          "order": 16
+        },
+        {
+          "topic_id": "ml-mlops-ci-cd-for-ml",
+          "title": "CI/CD for ML",
+          "order": 17
+        },
+        {
+          "topic_id": "ml-mlops-infrastructure-as-code",
+          "title": "infrastructure as code",
+          "order": 18
+        },
+        {
+          "topic_id": "ml-mlops-gpu-orchestration",
+          "title": "GPU orchestration",
+          "order": 19
+        },
+        {
+          "topic_id": "ml-mlops-data-versioning",
+          "title": "data versioning",
+          "order": 20
+        },
+        {
+          "topic_id": "ml-mlops-model-governance",
+          "title": "model governance",
+          "order": 21
+        },
+        {
+          "topic_id": "ml-mlops-serving-infrastructure",
+          "title": "serving infrastructure",
+          "order": 22
+        },
+        {
+          "topic_id": "ml-mlops-distributed-inference-infrastructure",
+          "title": "distributed inference infrastructure",
+          "order": 23
+        },
+        {
+          "topic_id": "ml-mlops-logging-systems",
+          "title": "logging systems",
+          "order": 24
+        },
+        {
+          "topic_id": "ml-mlops-production-debugging",
+          "title": "production debugging",
+          "order": 25
+        }
+      ],
+      "subchapters": []
+    },
+    {
+      "chapter_id": "ml-evaluation-metrics",
+      "title": "EVALUATION METRICS",
+      "order": 16,
+      "subchapters": [
+        {
+          "subchapter_id": "ml-evaluation-metrics-retrieval-metrics",
+          "title": "Retrieval Metrics",
+          "order": 1,
+          "topics": [
+            {
+              "topic_id": "ml-evaluation-metrics-retrieval-metrics-recall@k",
+              "title": "Recall@K",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-retrieval-metrics-precision@k",
+              "title": "Precision@K",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-retrieval-metrics-hit-rate",
+              "title": "Hit Rate",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-retrieval-metrics-mrr",
+              "title": "MRR",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-retrieval-metrics-map",
+              "title": "MAP",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-retrieval-metrics-ndcg",
+              "title": "NDCG",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-retrieval-metrics-success@k",
+              "title": "Success@K",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-retrieval-metrics-coverage",
+              "title": "Coverage",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-retrieval-metrics-semantic-similarity-score",
+              "title": "semantic similarity score",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-retrieval-metrics-retrieval-latency",
+              "title": "retrieval latency",
+              "order": 10
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-evaluation-metrics-ranking-metrics",
+          "title": "Ranking Metrics",
+          "order": 2,
+          "topics": [
+            {
+              "topic_id": "ml-evaluation-metrics-ranking-metrics-pairwise-accuracy",
+              "title": "pairwise accuracy",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-ranking-metrics-ranking-loss",
+              "title": "ranking loss",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-ranking-metrics-kendall-tau",
+              "title": "Kendall Tau",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-ranking-metrics-spearman-correlation",
+              "title": "Spearman correlation",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-ranking-metrics-click-through-prediction-accuracy",
+              "title": "click-through prediction accuracy",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-ranking-metrics-calibration-error",
+              "title": "calibration error",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-ranking-metrics-top-k-accuracy",
+              "title": "top-k accuracy",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-ranking-metrics-reranker-accuracy",
+              "title": "reranker accuracy",
+              "order": 8
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-evaluation-metrics-nlp-llm-metrics",
+          "title": "NLP / LLM Metrics",
+          "order": 3,
+          "topics": [
+            {
+              "topic_id": "ml-evaluation-metrics-nlp-llm-metrics-perplexity",
+              "title": "perplexity",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-nlp-llm-metrics-bleu",
+              "title": "BLEU",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-nlp-llm-metrics-rouge",
+              "title": "ROUGE",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-nlp-llm-metrics-meteor",
+              "title": "METEOR",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-nlp-llm-metrics-bertscore",
+              "title": "BERTScore",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-nlp-llm-metrics-exact-match",
+              "title": "exact match",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-nlp-llm-metrics-f1-score",
+              "title": "F1 score",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-nlp-llm-metrics-hallucination-rate",
+              "title": "hallucination rate",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-nlp-llm-metrics-factual-consistency",
+              "title": "factual consistency",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-nlp-llm-metrics-answer-relevance",
+              "title": "answer relevance",
+              "order": 10
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-evaluation-metrics-rag-metrics",
+          "title": "RAG Metrics",
+          "order": 4,
+          "topics": [
+            {
+              "topic_id": "ml-evaluation-metrics-rag-metrics-context-precision",
+              "title": "context precision",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-rag-metrics-context-recall",
+              "title": "context recall",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-rag-metrics-groundedness",
+              "title": "groundedness",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-rag-metrics-faithfulness",
+              "title": "faithfulness",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-rag-metrics-answer-context-alignment",
+              "title": "answer-context alignment",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-rag-metrics-citation-accuracy",
+              "title": "citation accuracy",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-rag-metrics-retrieval-usefulness",
+              "title": "retrieval usefulness",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-rag-metrics-chunk-relevance",
+              "title": "chunk relevance",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-rag-metrics-retrieval-coverage",
+              "title": "retrieval coverage",
+              "order": 9
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-evaluation-metrics-vision-metrics",
+          "title": "Vision Metrics",
+          "order": 5,
+          "topics": [
+            {
+              "topic_id": "ml-evaluation-metrics-vision-metrics-iou",
+              "title": "IoU",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-vision-metrics-map",
+              "title": "mAP",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-vision-metrics-psnr",
+              "title": "PSNR",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-vision-metrics-ssim",
+              "title": "SSIM",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-vision-metrics-fid",
+              "title": "FID",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-vision-metrics-clipscore",
+              "title": "CLIPScore",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-vision-metrics-segmentation-accuracy",
+              "title": "segmentation accuracy",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-vision-metrics-visual-grounding-accuracy",
+              "title": "visual grounding accuracy",
+              "order": 8
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-evaluation-metrics-speech-metrics",
+          "title": "Speech Metrics",
+          "order": 6,
+          "topics": [
+            {
+              "topic_id": "ml-evaluation-metrics-speech-metrics-wer",
+              "title": "WER",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-speech-metrics-cer",
+              "title": "CER",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-speech-metrics-mos",
+              "title": "MOS",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-speech-metrics-speaker-similarity-score",
+              "title": "speaker similarity score",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-speech-metrics-phoneme-error-rate",
+              "title": "phoneme error rate",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-speech-metrics-diarization-error-rate",
+              "title": "diarization error rate",
+              "order": 6
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-evaluation-metrics-safety-agent-metrics",
+          "title": "Safety / Agent Metrics",
+          "order": 7,
+          "topics": [
+            {
+              "topic_id": "ml-evaluation-metrics-safety-agent-metrics-toxicity-score",
+              "title": "toxicity score",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-safety-agent-metrics-jailbreak-resistance",
+              "title": "jailbreak resistance",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-safety-agent-metrics-adversarial-robustness",
+              "title": "adversarial robustness",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-safety-agent-metrics-tool-use-success-rate",
+              "title": "tool-use success rate",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-safety-agent-metrics-task-completion-rate",
+              "title": "task completion rate",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-safety-agent-metrics-reasoning-accuracy",
+              "title": "reasoning accuracy",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-safety-agent-metrics-memory-retrieval-accuracy",
+              "title": "memory retrieval accuracy",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-evaluation-metrics-safety-agent-metrics-hallucination-containment-rate",
+              "title": "hallucination containment rate",
+              "order": 8
+            }
+          ]
+        }
+      ],
+      "topics": []
+    },
+    {
+      "chapter_id": "ml-ai-agents",
+      "title": "AI AGENTS",
+      "order": 17,
+      "topics": [
+        {
+          "topic_id": "ml-ai-agents-reasoning-agents",
+          "title": "reasoning agents",
+          "order": 1
+        },
+        {
+          "topic_id": "ml-ai-agents-react-agents",
+          "title": "ReAct agents",
+          "order": 2
+        },
+        {
+          "topic_id": "ml-ai-agents-planning-agents",
+          "title": "planning agents",
+          "order": 3
+        },
+        {
+          "topic_id": "ml-ai-agents-tool-use-agents",
+          "title": "tool-use agents",
+          "order": 4
+        },
+        {
+          "topic_id": "ml-ai-agents-browser-agents",
+          "title": "browser agents",
+          "order": 5
+        },
+        {
+          "topic_id": "ml-ai-agents-code-agents",
+          "title": "code agents",
+          "order": 6
+        },
+        {
+          "topic_id": "ml-ai-agents-memory-agents",
+          "title": "memory agents",
+          "order": 7
+        },
+        {
+          "topic_id": "ml-ai-agents-autonomous-agents",
+          "title": "autonomous agents",
+          "order": 8
+        },
+        {
+          "topic_id": "ml-ai-agents-multi-agent-systems",
+          "title": "multi-agent systems",
+          "order": 9
+        },
+        {
+          "topic_id": "ml-ai-agents-langchain",
+          "title": "LangChain",
+          "order": 10
+        },
+        {
+          "topic_id": "ml-ai-agents-langgraph",
+          "title": "LangGraph",
+          "order": 11
+        },
+        {
+          "topic_id": "ml-ai-agents-mcp",
+          "title": "MCP",
+          "order": 12
+        },
+        {
+          "topic_id": "ml-ai-agents-orchestration-systems",
+          "title": "orchestration systems",
+          "order": 13
+        },
+        {
+          "topic_id": "ml-ai-agents-short-term-memory",
+          "title": "short-term memory",
+          "order": 14
+        },
+        {
+          "topic_id": "ml-ai-agents-long-term-memory",
+          "title": "long-term memory",
+          "order": 15
+        },
+        {
+          "topic_id": "ml-ai-agents-vector-memory",
+          "title": "vector memory",
+          "order": 16
+        },
+        {
+          "topic_id": "ml-ai-agents-reflection-loops",
+          "title": "reflection loops",
+          "order": 17
+        },
+        {
+          "topic_id": "ml-ai-agents-task-decomposition",
+          "title": "task decomposition",
+          "order": 18
+        },
+        {
+          "topic_id": "ml-ai-agents-agent-routing",
+          "title": "agent routing",
+          "order": 19
+        },
+        {
+          "topic_id": "ml-ai-agents-workflow-engines",
+          "title": "workflow engines",
+          "order": 20
+        },
+        {
+          "topic_id": "ml-ai-agents-agent-planning",
+          "title": "agent planning",
+          "order": 21
+        },
+        {
+          "topic_id": "ml-ai-agents-agent-evaluation",
+          "title": "agent evaluation",
+          "order": 22
+        },
+        {
+          "topic_id": "ml-ai-agents-distributed-agents",
+          "title": "distributed agents",
+          "order": 23
+        },
+        {
+          "topic_id": "ml-ai-agents-self-improving-agents",
+          "title": "self-improving agents",
+          "order": 24
+        },
+        {
+          "topic_id": "ml-ai-agents-browser-automation-agents",
+          "title": "browser automation agents",
+          "order": 25
+        }
+      ],
+      "subchapters": []
+    },
+    {
+      "chapter_id": "ml-security-safety",
+      "title": "SECURITY / SAFETY",
+      "order": 18,
+      "topics": [
+        {
+          "topic_id": "ml-security-safety-prompt-injection",
+          "title": "prompt injection",
+          "order": 1
+        },
+        {
+          "topic_id": "ml-security-safety-jailbreak-attacks",
+          "title": "jailbreak attacks",
+          "order": 2
+        },
+        {
+          "topic_id": "ml-security-safety-adversarial-attacks",
+          "title": "adversarial attacks",
+          "order": 3
+        },
+        {
+          "topic_id": "ml-security-safety-model-poisoning",
+          "title": "model poisoning",
+          "order": 4
+        },
+        {
+          "topic_id": "ml-security-safety-data-leakage",
+          "title": "data leakage",
+          "order": 5
+        },
+        {
+          "topic_id": "ml-security-safety-red-teaming",
+          "title": "red teaming",
+          "order": 6
+        },
+        {
+          "topic_id": "ml-security-safety-ai-alignment",
+          "title": "AI alignment",
+          "order": 7
+        },
+        {
+          "topic_id": "ml-security-safety-guardrails",
+          "title": "guardrails",
+          "order": 8
+        },
+        {
+          "topic_id": "ml-security-safety-content-moderation",
+          "title": "content moderation",
+          "order": 9
+        },
+        {
+          "topic_id": "ml-security-safety-privacy-preserving-ml",
+          "title": "privacy-preserving ML",
+          "order": 10
+        },
+        {
+          "topic_id": "ml-security-safety-federated-learning",
+          "title": "federated learning",
+          "order": 11
+        },
+        {
+          "topic_id": "ml-security-safety-differential-privacy",
+          "title": "differential privacy",
+          "order": 12
+        },
+        {
+          "topic_id": "ml-security-safety-secure-inference",
+          "title": "secure inference",
+          "order": 13
+        },
+        {
+          "topic_id": "ml-security-safety-sandboxing",
+          "title": "sandboxing",
+          "order": 14
+        },
+        {
+          "topic_id": "ml-security-safety-tool-permission-systems",
+          "title": "tool permission systems",
+          "order": 15
+        },
+        {
+          "topic_id": "ml-security-safety-hallucination-mitigation",
+          "title": "hallucination mitigation",
+          "order": 16
+        },
+        {
+          "topic_id": "ml-security-safety-constitutional-ai",
+          "title": "constitutional AI",
+          "order": 17
+        },
+        {
+          "topic_id": "ml-security-safety-safety-classifiers",
+          "title": "safety classifiers",
+          "order": 18
+        },
+        {
+          "topic_id": "ml-security-safety-watermarking",
+          "title": "watermarking",
+          "order": 19
+        },
+        {
+          "topic_id": "ml-security-safety-secure-agent-systems",
+          "title": "secure agent systems",
+          "order": 20
+        },
+        {
+          "topic_id": "ml-security-safety-model-auditing",
+          "title": "model auditing",
+          "order": 21
+        },
+        {
+          "topic_id": "ml-security-safety-adversarial-robustness",
+          "title": "adversarial robustness",
+          "order": 22
+        },
+        {
+          "topic_id": "ml-security-safety-prompt-hardening",
+          "title": "prompt hardening",
+          "order": 23
+        },
+        {
+          "topic_id": "ml-security-safety-secure-retrieval-systems",
+          "title": "secure retrieval systems",
+          "order": 24
+        },
+        {
+          "topic_id": "ml-security-safety-policy-enforcement-systems",
+          "title": "policy enforcement systems",
+          "order": 25
+        }
+      ],
+      "subchapters": []
+    },
+    {
+      "chapter_id": "ml-frontier-models-and-architectures",
+      "title": "FRONTIER MODELS & ARCHITECTURES",
+      "order": 19,
+      "subchapters": [
+        {
+          "subchapter_id": "ml-frontier-models-and-architectures-encoder-only",
+          "title": "Encoder-Only",
+          "order": 1,
+          "topics": [
+            {
+              "topic_id": "ml-frontier-models-and-architectures-encoder-only-bert",
+              "title": "BERT",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-encoder-only-roberta",
+              "title": "RoBERTa",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-encoder-only-deberta",
+              "title": "DeBERTa",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-encoder-only-mpnet",
+              "title": "MPNet",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-encoder-only-modernbert",
+              "title": "ModernBERT",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-encoder-only-e5",
+              "title": "E5",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-encoder-only-sentence-bert",
+              "title": "Sentence-BERT",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-encoder-only-colbert",
+              "title": "ColBERT",
+              "order": 8
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-frontier-models-and-architectures-decoder-only",
+          "title": "Decoder-Only",
+          "order": 2,
+          "topics": [
+            {
+              "topic_id": "ml-frontier-models-and-architectures-decoder-only-gpt-2",
+              "title": "GPT-2",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-decoder-only-gpt-3",
+              "title": "GPT-3",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-decoder-only-gpt-4",
+              "title": "GPT-4",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-decoder-only-gpt-4-1",
+              "title": "GPT-4.1",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-decoder-only-claude-3-4",
+              "title": "Claude 3/4",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-decoder-only-gemini-1-5-2",
+              "title": "Gemini 1.5/2",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-decoder-only-llama-1-2-3",
+              "title": "LLaMA 1/2/3",
+              "order": 7
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-decoder-only-deepseek-v3",
+              "title": "DeepSeek V3",
+              "order": 8
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-decoder-only-deepseek-r1",
+              "title": "DeepSeek R1",
+              "order": 9
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-decoder-only-mistral",
+              "title": "Mistral",
+              "order": 10
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-decoder-only-mixtral",
+              "title": "Mixtral",
+              "order": 11
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-decoder-only-qwen",
+              "title": "Qwen",
+              "order": 12
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-decoder-only-falcon",
+              "title": "Falcon",
+              "order": 13
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-decoder-only-phi",
+              "title": "Phi",
+              "order": 14
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-decoder-only-command-r",
+              "title": "Command-R",
+              "order": 15
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-decoder-only-gemma",
+              "title": "Gemma",
+              "order": 16
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-decoder-only-grok",
+              "title": "Grok",
+              "order": 17
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-frontier-models-and-architectures-encoder-decoder",
+          "title": "Encoder-Decoder",
+          "order": 3,
+          "topics": [
+            {
+              "topic_id": "ml-frontier-models-and-architectures-encoder-decoder-t5",
+              "title": "T5",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-encoder-decoder-flan-t5",
+              "title": "FLAN-T5",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-encoder-decoder-bart",
+              "title": "BART",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-encoder-decoder-ul2",
+              "title": "UL2",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-encoder-decoder-pegasus",
+              "title": "Pegasus",
+              "order": 5
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-frontier-models-and-architectures-sparse-moe-models",
+          "title": "Sparse / MoE Models",
+          "order": 4,
+          "topics": [
+            {
+              "topic_id": "ml-frontier-models-and-architectures-sparse-moe-models-switch-transformer",
+              "title": "Switch Transformer",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-sparse-moe-models-mixtral",
+              "title": "Mixtral",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-sparse-moe-models-deepseek-moe",
+              "title": "DeepSeek MoE",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-sparse-moe-models-gemini-moe",
+              "title": "Gemini MoE",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-sparse-moe-models-expert-routing-architectures",
+              "title": "expert routing architectures",
+              "order": 5
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-frontier-models-and-architectures-long-context-models",
+          "title": "Long-Context Models",
+          "order": 5,
+          "topics": [
+            {
+              "topic_id": "ml-frontier-models-and-architectures-long-context-models-claude-long-context-systems",
+              "title": "Claude long-context systems",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-long-context-models-gemini-million-token-context",
+              "title": "Gemini million-token context",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-long-context-models-longformer",
+              "title": "Longformer",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-long-context-models-transformer-xl",
+              "title": "Transformer-XL",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-long-context-models-retro",
+              "title": "RETRO",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-long-context-models-recurrent-memory-transformers",
+              "title": "recurrent memory transformers",
+              "order": 6
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-frontier-models-and-architectures-state-space-transformer-alternatives",
+          "title": "State Space / Transformer Alternatives",
+          "order": 6,
+          "topics": [
+            {
+              "topic_id": "ml-frontier-models-and-architectures-state-space-transformer-alternatives-mamba",
+              "title": "Mamba",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-state-space-transformer-alternatives-rwkv",
+              "title": "RWKV",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-state-space-transformer-alternatives-hyena",
+              "title": "Hyena",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-state-space-transformer-alternatives-retnet",
+              "title": "RetNet",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-state-space-transformer-alternatives-s4",
+              "title": "S4",
+              "order": 5
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-frontier-models-and-architectures-multimodal-models",
+          "title": "Multimodal Models",
+          "order": 7,
+          "topics": [
+            {
+              "topic_id": "ml-frontier-models-and-architectures-multimodal-models-gpt-4o",
+              "title": "GPT-4o",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-multimodal-models-gemini-multimodal",
+              "title": "Gemini multimodal",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-multimodal-models-claude-vision",
+              "title": "Claude Vision",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-multimodal-models-flamingo",
+              "title": "Flamingo",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-multimodal-models-kosmos",
+              "title": "Kosmos",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-multimodal-models-llava",
+              "title": "LLaVA",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-multimodal-models-qwen-vl",
+              "title": "Qwen-VL",
+              "order": 7
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-frontier-models-and-architectures-diffusion-generative-models",
+          "title": "Diffusion / Generative Models",
+          "order": 8,
+          "topics": [
+            {
+              "topic_id": "ml-frontier-models-and-architectures-diffusion-generative-models-stable-diffusion",
+              "title": "Stable Diffusion",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-diffusion-generative-models-sdxl",
+              "title": "SDXL",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-diffusion-generative-models-flux",
+              "title": "Flux",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-diffusion-generative-models-dall-e",
+              "title": "DALL\u00b7E",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-diffusion-generative-models-imagen",
+              "title": "Imagen",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-diffusion-generative-models-midjourney",
+              "title": "Midjourney",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-diffusion-generative-models-diffusion-transformers",
+              "title": "diffusion transformers",
+              "order": 7
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-frontier-models-and-architectures-speech-models",
+          "title": "Speech Models",
+          "order": 9,
+          "topics": [
+            {
+              "topic_id": "ml-frontier-models-and-architectures-speech-models-whisper",
+              "title": "Whisper",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-speech-models-seamlessm4t",
+              "title": "SeamlessM4T",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-speech-models-vall-e",
+              "title": "VALL-E",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-speech-models-audiolm",
+              "title": "AudioLM",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-speech-models-bark",
+              "title": "Bark",
+              "order": 5
+            }
+          ]
+        },
+        {
+          "subchapter_id": "ml-frontier-models-and-architectures-embedding-models",
+          "title": "Embedding Models",
+          "order": 10,
+          "topics": [
+            {
+              "topic_id": "ml-frontier-models-and-architectures-embedding-models-e5",
+              "title": "E5",
+              "order": 1
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-embedding-models-bge",
+              "title": "BGE",
+              "order": 2
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-embedding-models-gte",
+              "title": "GTE",
+              "order": 3
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-embedding-models-voyage-embeddings",
+              "title": "Voyage embeddings",
+              "order": 4
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-embedding-models-jina-embeddings",
+              "title": "Jina embeddings",
+              "order": 5
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-embedding-models-openai-embeddings",
+              "title": "OpenAI embeddings",
+              "order": 6
+            },
+            {
+              "topic_id": "ml-frontier-models-and-architectures-embedding-models-colbertv2",
+              "title": "ColBERTv2",
+              "order": 7
+            }
+          ]
+        }
+      ],
+      "topics": []
+    },
+    {
+      "chapter_id": "ml-advanced-topics",
+      "title": "ADVANCED TOPICS",
+      "order": 20,
+      "topics": [
+        {
+          "topic_id": "ml-advanced-topics-induction-bias",
+          "title": "induction bias",
+          "order": 1
+        },
+        {
+          "topic_id": "ml-advanced-topics-in-context-learning-theory",
+          "title": "in-context learning theory",
+          "order": 2
+        },
+        {
+          "topic_id": "ml-advanced-topics-mechanistic-interpretability",
+          "title": "mechanistic interpretability",
+          "order": 3
+        },
+        {
+          "topic_id": "ml-advanced-topics-sparse-autoencoders",
+          "title": "sparse autoencoders",
+          "order": 4
+        },
+        {
+          "topic_id": "ml-advanced-topics-activation-steering",
+          "title": "activation steering",
+          "order": 5
+        },
+        {
+          "topic_id": "ml-advanced-topics-steering-vectors",
+          "title": "steering vectors",
+          "order": 6
+        },
+        {
+          "topic_id": "ml-advanced-topics-circuit-discovery",
+          "title": "circuit discovery",
+          "order": 7
+        },
+        {
+          "topic_id": "ml-advanced-topics-feature-superposition",
+          "title": "feature superposition",
+          "order": 8
+        },
+        {
+          "topic_id": "ml-advanced-topics-chain-of-thought-reasoning",
+          "title": "chain-of-thought reasoning",
+          "order": 9
+        },
+        {
+          "topic_id": "ml-advanced-topics-tree-of-thought-reasoning",
+          "title": "tree-of-thought reasoning",
+          "order": 10
+        },
+        {
+          "topic_id": "ml-advanced-topics-graph-of-thought-reasoning",
+          "title": "graph-of-thought reasoning",
+          "order": 11
+        },
+        {
+          "topic_id": "ml-advanced-topics-self-consistency-decoding",
+          "title": "self-consistency decoding",
+          "order": 12
+        },
+        {
+          "topic_id": "ml-advanced-topics-reasoning-token-scaling-laws",
+          "title": "reasoning-token scaling laws",
+          "order": 13
+        },
+        {
+          "topic_id": "ml-advanced-topics-test-time-compute-scaling",
+          "title": "test-time compute scaling",
+          "order": 14
+        },
+        {
+          "topic_id": "ml-advanced-topics-raptor-rag",
+          "title": "RAPTOR RAG",
+          "order": 15
+        },
+        {
+          "topic_id": "ml-advanced-topics-graphrag",
+          "title": "GraphRAG",
+          "order": 16
+        },
+        {
+          "topic_id": "ml-advanced-topics-lightrag",
+          "title": "LightRAG",
+          "order": 17
+        },
+        {
+          "topic_id": "ml-advanced-topics-corrective-rag",
+          "title": "corrective RAG",
+          "order": 18
+        },
+        {
+          "topic_id": "ml-advanced-topics-adaptive-rag",
+          "title": "adaptive RAG",
+          "order": 19
+        },
+        {
+          "topic_id": "ml-advanced-topics-self-rag",
+          "title": "self-RAG",
+          "order": 20
+        },
+        {
+          "topic_id": "ml-advanced-topics-memory-augmented-transformers",
+          "title": "memory-augmented transformers",
+          "order": 21
+        },
+        {
+          "topic_id": "ml-advanced-topics-recurrent-memory-transformers",
+          "title": "recurrent memory transformers",
+          "order": 22
+        },
+        {
+          "topic_id": "ml-advanced-topics-transformer-xl",
+          "title": "Transformer-XL",
+          "order": 23
+        },
+        {
+          "topic_id": "ml-advanced-topics-retro",
+          "title": "RETRO",
+          "order": 24
+        },
+        {
+          "topic_id": "ml-advanced-topics-retnet",
+          "title": "RETNet",
+          "order": 25
+        },
+        {
+          "topic_id": "ml-advanced-topics-matryoshka-embeddings",
+          "title": "Matryoshka embeddings",
+          "order": 26
+        },
+        {
+          "topic_id": "ml-advanced-topics-colbertv2",
+          "title": "ColBERTv2",
+          "order": 27
+        },
+        {
+          "topic_id": "ml-advanced-topics-late-interaction-retrieval",
+          "title": "late interaction retrieval",
+          "order": 28
+        },
+        {
+          "topic_id": "ml-advanced-topics-semantic-caching",
+          "title": "semantic caching",
+          "order": 29
+        },
+        {
+          "topic_id": "ml-advanced-topics-vector-quantization",
+          "title": "vector quantization",
+          "order": 30
+        },
+        {
+          "topic_id": "ml-advanced-topics-product-quantization",
+          "title": "product quantization",
+          "order": 31
+        },
+        {
+          "topic_id": "ml-advanced-topics-hnsw-internals",
+          "title": "HNSW internals",
+          "order": 32
+        },
+        {
+          "topic_id": "ml-advanced-topics-ann-optimization",
+          "title": "ANN optimization",
+          "order": 33
+        },
+        {
+          "topic_id": "ml-advanced-topics-fourier-transforms-in-ml",
+          "title": "Fourier transforms in ML",
+          "order": 34
+        },
+        {
+          "topic_id": "ml-advanced-topics-fft-attention",
+          "title": "FFT attention",
+          "order": 35
+        },
+        {
+          "topic_id": "ml-advanced-topics-graph-neural-networks",
+          "title": "graph neural networks",
+          "order": 36
+        },
+        {
+          "topic_id": "ml-advanced-topics-graph-transformers",
+          "title": "graph transformers",
+          "order": 37
+        },
+        {
+          "topic_id": "ml-advanced-topics-knowledge-graphs",
+          "title": "knowledge graphs",
+          "order": 38
+        },
+        {
+          "topic_id": "ml-advanced-topics-two-tower-recommendation-systems",
+          "title": "two-tower recommendation systems",
+          "order": 39
+        },
+        {
+          "topic_id": "ml-advanced-topics-dssm-recommenders",
+          "title": "DSSM recommenders",
+          "order": 40
+        },
+        {
+          "topic_id": "ml-advanced-topics-diffusion-transformers",
+          "title": "diffusion transformers",
+          "order": 41
+        },
+        {
+          "topic_id": "ml-advanced-topics-latent-diffusion",
+          "title": "latent diffusion",
+          "order": 42
+        },
+        {
+          "topic_id": "ml-advanced-topics-rectified-flow-models",
+          "title": "rectified flow models",
+          "order": 43
+        },
+        {
+          "topic_id": "ml-advanced-topics-consistency-models",
+          "title": "consistency models",
+          "order": 44
+        },
+        {
+          "topic_id": "ml-advanced-topics-flow-matching",
+          "title": "flow matching",
+          "order": 45
+        },
+        {
+          "topic_id": "ml-advanced-topics-world-models",
+          "title": "world models",
+          "order": 46
+        },
+        {
+          "topic_id": "ml-advanced-topics-neuro-symbolic-ai",
+          "title": "neuro-symbolic AI",
+          "order": 47
+        },
+        {
+          "topic_id": "ml-advanced-topics-liquid-neural-networks",
+          "title": "liquid neural networks",
+          "order": 48
+        },
+        {
+          "topic_id": "ml-advanced-topics-continual-learning",
+          "title": "continual learning",
+          "order": 49
+        },
+        {
+          "topic_id": "ml-advanced-topics-catastrophic-forgetting",
+          "title": "catastrophic forgetting",
+          "order": 50
+        },
+        {
+          "topic_id": "ml-advanced-topics-synthetic-reasoning-datasets",
+          "title": "synthetic reasoning datasets",
+          "order": 51
+        },
+        {
+          "topic_id": "ml-advanced-topics-active-retrieval",
+          "title": "active retrieval",
+          "order": 52
+        },
+        {
+          "topic_id": "ml-advanced-topics-adaptive-computation-time",
+          "title": "adaptive computation time",
+          "order": 53
+        },
+        {
+          "topic_id": "ml-advanced-topics-dynamic-routing-networks",
+          "title": "dynamic routing networks",
+          "order": 54
+        },
+        {
+          "topic_id": "ml-advanced-topics-associative-memory-models",
+          "title": "associative memory models",
+          "order": 55
+        },
+        {
+          "topic_id": "ml-advanced-topics-framenet",
+          "title": "Framenet",
+          "order": 56
+        },
+        {
+          "topic_id": "ml-advanced-topics-semantic-role-labeling",
+          "title": "semantic role labeling",
+          "order": 57
+        },
+        {
+          "topic_id": "ml-advanced-topics-ontology-learning",
+          "title": "ontology learning",
+          "order": 58
+        },
+        {
+          "topic_id": "ml-advanced-topics-seo-for-llms",
+          "title": "SEO for LLMs",
+          "order": 59
+        },
+        {
+          "topic_id": "ml-advanced-topics-aeo",
+          "title": "AEO",
+          "order": 60
+        },
+        {
+          "topic_id": "ml-advanced-topics-geo",
+          "title": "GEO",
+          "order": 61
+        },
+        {
+          "topic_id": "ml-advanced-topics-browser-automation-agents",
+          "title": "browser automation agents",
+          "order": 62
+        },
+        {
+          "topic_id": "ml-advanced-topics-code-synthesis-agents",
+          "title": "code synthesis agents",
+          "order": 63
+        },
+        {
+          "topic_id": "ml-advanced-topics-self-improving-agents",
+          "title": "self-improving agents",
+          "order": 64
+        },
+        {
+          "topic_id": "ml-advanced-topics-toolformer",
+          "title": "Toolformer",
+          "order": 65
+        },
+        {
+          "topic_id": "ml-advanced-topics-mcp-servers",
+          "title": "MCP servers",
+          "order": 66
+        },
+        {
+          "topic_id": "ml-advanced-topics-ai-operating-systems",
+          "title": "AI operating systems",
+          "order": 67
+        },
+        {
+          "topic_id": "ml-advanced-topics-federated-transformers",
+          "title": "federated transformers",
+          "order": 68
+        },
+        {
+          "topic_id": "ml-advanced-topics-edge-llms",
+          "title": "edge LLMs",
+          "order": 69
+        },
+        {
+          "topic_id": "ml-advanced-topics-tiny-language-models",
+          "title": "tiny language models",
+          "order": 70
+        },
+        {
+          "topic_id": "ml-advanced-topics-multilingual-transfer-learning",
+          "title": "multilingual transfer learning",
+          "order": 71
+        },
+        {
+          "topic_id": "ml-advanced-topics-cross-lingual-embeddings",
+          "title": "cross-lingual embeddings",
+          "order": 72
+        },
+        {
+          "topic_id": "ml-advanced-topics-emergent-abilities-scaling-laws",
+          "title": "emergent abilities scaling laws",
+          "order": 73
+        },
+        {
+          "topic_id": "ml-advanced-topics-scaling-laws-in-transformers",
+          "title": "scaling laws in transformers",
+          "order": 74
+        },
+        {
+          "topic_id": "ml-advanced-topics-chinchilla-scaling-laws",
+          "title": "Chinchilla scaling laws",
+          "order": 75
+        },
+        {
+          "topic_id": "ml-advanced-topics-synthetic-data-curricula",
+          "title": "synthetic data curricula",
+          "order": 76
+        },
+        {
+          "topic_id": "ml-advanced-topics-retrieval-compression",
+          "title": "retrieval compression",
+          "order": 77
+        },
+        {
+          "topic_id": "ml-advanced-topics-multimodal-fusion",
+          "title": "multimodal fusion",
+          "order": 78
+        },
+        {
+          "topic_id": "ml-advanced-topics-dynamic-sparse-attention",
+          "title": "dynamic sparse attention",
+          "order": 79
+        },
+        {
+          "topic_id": "ml-advanced-topics-moe-load-balancing",
+          "title": "MoE load balancing",
+          "order": 80
+        },
+        {
+          "topic_id": "ml-advanced-topics-sparse-activation-training",
+          "title": "sparse activation training",
+          "order": 81
+        },
+        {
+          "topic_id": "ml-advanced-topics-expert-routing",
+          "title": "expert routing",
+          "order": 82
+        },
+        {
+          "topic_id": "ml-advanced-topics-memory-compression-in-agents",
+          "title": "memory compression in agents",
+          "order": 83
+        },
+        {
+          "topic_id": "ml-advanced-topics-autonomous-tool-chaining",
+          "title": "autonomous tool chaining",
+          "order": 84
+        },
+        {
+          "topic_id": "ml-advanced-topics-hierarchical-planning-systems",
+          "title": "hierarchical planning systems",
+          "order": 85
+        },
+        {
+          "topic_id": "ml-advanced-topics-self-healing-agents",
+          "title": "self-healing agents",
+          "order": 86
+        },
+        {
+          "topic_id": "ml-advanced-topics-cognitive-architectures",
+          "title": "cognitive architectures",
+          "order": 87
+        },
+        {
+          "topic_id": "ml-advanced-topics-neuromorphic-computing",
+          "title": "neuromorphic computing",
+          "order": 88
+        },
+        {
+          "topic_id": "ml-advanced-topics-differentiable-memory-systems",
+          "title": "differentiable memory systems",
+          "order": 89
+        },
+        {
+          "topic_id": "ml-advanced-topics-retrieval-aware-training",
+          "title": "retrieval-aware training",
+          "order": 90
+        },
+        {
+          "topic_id": "ml-advanced-topics-long-context-compression",
+          "title": "long-context compression",
+          "order": 91
+        },
+        {
+          "topic_id": "ml-advanced-topics-token-merging",
+          "title": "token merging",
+          "order": 92
+        },
+        {
+          "topic_id": "ml-advanced-topics-speculative-sampling",
+          "title": "speculative sampling",
+          "order": 93
+        },
+        {
+          "topic_id": "ml-advanced-topics-constrained-reasoning-systems",
+          "title": "constrained reasoning systems",
+          "order": 94
+        },
+        {
+          "topic_id": "ml-advanced-topics-neural-search-systems",
+          "title": "neural search systems",
+          "order": 95
+        },
+        {
+          "topic_id": "ml-advanced-topics-retrieval-aware-decoding",
+          "title": "retrieval-aware decoding",
+          "order": 96
+        },
+        {
+          "topic_id": "ml-advanced-topics-semantic-chunk-optimization",
+          "title": "semantic chunk optimization",
+          "order": 97
+        },
+        {
+          "topic_id": "ml-advanced-topics-adaptive-retrieval-routing",
+          "title": "adaptive retrieval routing",
+          "order": 98
+        },
+        {
+          "topic_id": "ml-advanced-topics-latent-space-planning",
+          "title": "latent space planning",
+          "order": 99
+        },
+        {
+          "topic_id": "ml-advanced-topics-generative-retrieval",
+          "title": "generative retrieval",
+          "order": 100
+        },
+        {
+          "topic_id": "ml-advanced-topics-differentiable-search",
+          "title": "differentiable search",
+          "order": 101
+        },
+        {
+          "topic_id": "ml-advanced-topics-embodied-ai",
+          "title": "embodied AI",
+          "order": 102
+        },
+        {
+          "topic_id": "ml-advanced-topics-robotics-transformers",
+          "title": "robotics transformers",
+          "order": 103
+        },
+        {
+          "topic_id": "ml-advanced-topics-vision-language-action-models",
+          "title": "vision-language-action models",
+          "order": 104
+        }
+      ],
+      "subchapters": []
+    }
+  ]
+}
